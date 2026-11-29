@@ -1,10 +1,14 @@
 {
-  "generated": "2026-11-28T22:03:58.270788+00:00",
+  "generated": "2026-11-29T05:30:23.925032+00:00",
   "briefing": "5 PM",
   "columns": {
     "monrovia": {
-      "summary": "- Council to consider $22.3 million Community Center construction contract\n- Monrovia cross country runners qualify for state championships first time\n- Enson Market to take over Good Fortune store on Duarte\n- Sheriff offers tips on preventing Christmas package theft locally",
+      "summary": "- Heavy rain Tuesday could bring more than 2 inches to Monrovia\n- Council to consider $22.3 million Community Center construction contract\n- Monrovia cross country runners qualify for state championships, first time\n- Enson Market to take over Good Fortune store on Duarte Road",
       "headlines": [
+        {
+          "headline": "Heavy rain Tuesday could bring more than 2 inches to Monrovia",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Sheriff's Department offers tips on preventing Christmas package theft",
           "source": "Monrovia Now"
@@ -82,11 +86,11 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "Playful Trixie has her ball; now she just needs her people",
-          "source": "Monrovia Now"
+          "headline": "Monrovia High School (CA) Soccer - MaxPreps",
+          "source": "Google News"
         },
         {
-          "headline": "Monrovia High School (CA) Soccer - MaxPreps",
+          "headline": "Dave Hadley Obituary (2026) - Monrovia, CA - Light Memorial & Funeral Chapel - Monrovia - Legacy obituary",
           "source": "Google News"
         },
         {
@@ -118,7 +122,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Second Large Quake Rattles SoCal After Series Of Aftershocks",
+          "headline": "85 Aftershocks And Counting \u2014 Shaken SoCal Braces For Days Of Earthquakes",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Dozens Of Aftershocks Rattle SoCal After One Of LA's Largest Quakes In Years",
           "source": "Patch Monrovia"
         },
         {
@@ -127,10 +135,6 @@
         },
         {
           "headline": "'The Further Mis-Adventures Of Cliff Booth' Review: Brad Pitt Brings The Man Behind The Legend Into Focus",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "Small Business Saturday In LA County: Local Shops Feel The Squeeze",
           "source": "Patch Monrovia"
         },
         {
@@ -207,12 +211,12 @@
         }
       ],
       "relevance": {
-        "0": false,
-        "1": true,
+        "0": true,
+        "1": false,
         "2": true,
         "3": true,
-        "4": false,
-        "5": true,
+        "4": true,
+        "5": false,
         "6": true,
         "7": true,
         "8": true,
@@ -234,23 +238,23 @@
         "24": true,
         "25": true,
         "26": true,
-        "27": false,
+        "27": true,
         "28": false,
-        "29": true,
+        "29": false,
         "30": false,
-        "31": false,
+        "31": true,
         "32": false,
-        "33": true,
-        "34": false,
-        "35": true,
-        "36": false,
-        "37": true,
-        "38": false,
-        "39": true
+        "33": false,
+        "34": true,
+        "35": false,
+        "36": true,
+        "37": false,
+        "38": true,
+        "39": false
       }
     },
     "sgv": {
-      "summary": "- San Gabriel wins second CIF-SS football championship in five years\n- New mobility hub to connect San Gabriel Valley parks, trails\n- Sunny weather expected through Thanksgiving week across region\n- West Covina police chief resigns, recommends internal successor",
+      "summary": "- San Gabriel wins second football championship in five years, defeats Santa Ana Valley\n- New mobility hub aims to connect San Gabriel Valley parks and trails\n- West Covina police chief resigns, recommends in-house replacement\n- Sunny weather expected throughout Thanksgiving week in San Gabriel Valley",
       "headlines": [
         {
           "headline": "New San Gabriel Valley \u2018Mobility Hub\u2019 seeks to connect parks, trails, neighborhoods - San Gabriel Valley Tribune",
@@ -262,6 +266,10 @@
         },
         {
           "headline": "San Gabriel Valley Girls Athlete of the Week: Isla Terrill, Monrovia - Pasadena Star News",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "\u2018The miracle\u2019 in 3-D: Tour brings statue of the Virgin of Guadalupe to L.A. faithful - Los Angeles Times",
           "source": "Google News SGV"
         },
         {
@@ -309,6 +317,10 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "High school football: Your guide to Saturday\u2019s championship games - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "West Covina\u2019s police chief resigns, recommends in-house replacement - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
@@ -317,19 +329,11 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "Manhattan Beach resident describes terrifying shaking, earthquake damage - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "Road closures listed for this weekend\u2019s Hollywood Christmas parade - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Photos: Rose Bowl loop hosts annual Turkey Trot 5K - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "5-cent Hershey bars? Buy them Wednesday in Southern California - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Column: A new neighbor gives a Duarte Thanksgiving a holiday boost - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -421,7 +425,27 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "5.0 magnitude quake strikes Manhattan Beach area, strong aftershocks follow, USGS says",
+          "headline": "Mike Love, co-founder of Beach Boys and lead singer of 'California Girls,' dies at 85",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+          "source": "ABC7"
+        },
+        {
+          "headline": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+          "source": "ABC7"
+        },
+        {
+          "headline": "USC defeats UCLA in clash at the Rose Bowl, likely ending Bruins' playoff hopes",
+          "source": "ABC7"
+        },
+        {
+          "headline": "3 USC band members arrested after alleged vandalism at UCLA campus",
+          "source": "ABC7"
+        },
+        {
+          "headline": "5.0 magnitude earthquake strikes Manhattan Beach area, followed by strong aftershocks, USGS says",
           "source": "ABC7"
         },
         {
@@ -442,10 +466,6 @@
         },
         {
           "headline": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast",
-          "source": "ABC7"
-        },
-        {
-          "headline": "UCLA and USC set to clash at Rose Bowl in rivalry showdown; Bruins QB Dieffenbach questionable",
           "source": "ABC7"
         },
         {
@@ -483,22 +503,6 @@
         {
           "headline": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
           "source": "ABC7"
-        },
-        {
-          "headline": "Bay Area man kills wife, wounds 16-year-old stepdaughter after argument on Thanksgiving, police say",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Oakley shooting news today: Man kills wife, injures 16-year-old stepdaughter in Thanksgiving domestic shooting in Oakley, California in 500-block of Marathon Drive, police say",
-          "source": "ABC7"
-        },
-        {
-          "headline": "LADWP interim chief says transparency, audit key to rebuilding public trust",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Los Angeles Auto Show rolls on at Convention Center with new vehicles, test drives, and classic cars",
-          "source": "ABC7"
         }
       ],
       "relevance": {
@@ -506,7 +510,7 @@
         "1": true,
         "2": true,
         "3": false,
-        "4": true,
+        "4": false,
         "5": true,
         "6": true,
         "7": true,
@@ -517,35 +521,35 @@
         "12": true,
         "13": true,
         "14": true,
-        "15": false,
-        "16": false,
-        "17": true,
+        "15": true,
+        "16": true,
+        "17": false,
         "18": false,
-        "19": true,
+        "19": false,
         "20": true,
         "21": true,
         "22": false,
         "23": false,
-        "24": true,
+        "24": false,
         "25": true,
         "26": true,
         "27": true,
-        "28": true,
+        "28": false,
         "29": true,
         "30": false,
-        "31": true,
+        "31": false,
         "32": false,
         "33": true,
-        "34": true,
+        "34": false,
         "35": false,
         "36": false,
         "37": true,
-        "38": true,
+        "38": false,
         "39": true
       }
     },
     "county": {
-      "summary": "- Magnitude 5.0 earthquake shakes LA County with ongoing aftershocks\n- King tides batter Southern California coast; coastal flood warnings issued\n- Judge sanctions LA city attorney, orders forensic device search\n- Multiple cars and school buses set on fire across LA",
+      "summary": "- Magnitude 5.0 earthquake rattles LA County with continued aftershock activity\n- LA city attorney sanctioned, faces forensic device search over penalty\n- King tides batter Southern California coast; coastal flood warnings issued\n- Multiple cars and school buses set ablaze across Los Angeles",
       "headlines": [
         {
           "headline": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
@@ -692,6 +696,10 @@
           "source": "Fox 11 LA"
         },
         {
+          "headline": "Florida woman killed husband in Thanksgiving Day shooting, sheriff says",
+          "source": "Fox 11 LA"
+        },
+        {
           "headline": "Crowds fill the streets for first-ever Saturday Thanksgiving parade",
           "source": "Fox 11 LA"
         },
@@ -704,51 +712,47 @@
           "source": "Fox 11 LA"
         },
         {
-          "headline": "Thanksgiving feast sends 15 people to hospital with potential food poisoning: Reports",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "CHP Says `Outlaw Motorcycle Gang\u2019 Involved in Crash on I-10",
+          "headline": "No Tickets Sold With All Six SuperLotto Plus Numbers",
           "source": "MyNewsLA"
         },
         {
-          "headline": "LA, Orange County Gas Prices Drop Slightly",
+          "headline": "Strong Earthquakes Shake Los Angeles; No Reports of Major Damage",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "Debris Flow Forecast Issued for 13 LA County Burn Areas Ahead of Storm",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "USC Routs UCLA, Likely Ending Bruins\u2019 Playoff Hopes",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "USC Routs UCLA, Likely Ending Bruins\u2019 Playoff Hopes",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "Two-Vehicle Collision in Cabazon Results in Two Extracted",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "Manhattan Beach Resident Describes Terrifying Shaking, Damage from Quakes",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "USC Routs UCLA, Likely Ending Bruins\u2019 Playoff Hopes",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "Multi-Vehicle Crash Occurs on Interstate 10 in Beaumont",
+          "source": "MyNewsLA"
+        },
+        {
+          "headline": "Strong Earthquakes Shake Los Angeles; No Reports of Major Damage",
           "source": "MyNewsLA"
         },
         {
           "headline": "Strong Earthquake Shakes Los Angeles; No Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Strong Earthquake Shakes Los Angeles; No Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Strong Earthquake Shakes Los Angeles; No Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Strong Earthquake Shakes Los Angeles; No Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Pedestrian Killed by Torrance Transit Bus in Redondo Beach",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Strong Earthquake Shakes Los Angeles; No Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "No Reports of Damage in Riverside County After Earthquake Strikes LA",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Strong Earthquake Shakes Los Angeles; No Early Reports of Major Damage",
-          "source": "MyNewsLA"
-        },
-        {
-          "headline": "Riverside County Gas Prices Continue Dropping",
           "source": "MyNewsLA"
         },
         {
@@ -760,7 +764,39 @@
           "source": "Google News LA"
         },
         {
-          "headline": "Magnitude 5.0 earthquake jolts Southern California coast near Manhattan Beach as aftershocks follow - FOX Weather",
+          "headline": "Los Angeles earthquake today: 5.0 magnitude quake strikes Manhattan Beach area, followed by strong aftershocks, USGS says - ABC7 New York",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Debris Flow Forecast Issued for 13 LA County Burn Areas Ahead of Storm - MyNewsLA.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Magnitude 5.0 earthquake rattles Southern California, causing damage at LAX, triggering dozens of aftershocks - FOX Weather",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "5.0 magnitude earthquake strikes Los Angeles County, USGS says - ABC7 Chicago",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Strong Earthquakes Strike Los Angeles Area - Deadline",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. Read more below. - Facebook",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Los Angeles Earthquake: What We Know About the 5.0 Quake Off Manhattan Beach - Around Prague",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "5.0-magnitude earthquake, aftershocks rattle Southern California - TRT World",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Los Angeles earthquake now: Magnitude 5.0 LA quake hits Southern California - Beinsure",
           "source": "Google News LA"
         },
         {
@@ -772,31 +808,7 @@
           "source": "Google News LA"
         },
         {
-          "headline": "A strong earthquake has struck the Los Angles area. The quake occurred at 9:30 a.m. PT with the epicenter four miles from Manhattan Beach. Read more below. - Facebook",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Los Angeles earthquake now: Magnitude 5.0 quake hits Southern California - Beinsure",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Storms Could Bring Flash Flooding and Tree-Toppling Winds to County - westsidecurrent.com",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Suspected arsonist found hiding in attic after Los Angeles County brush fire - KTLA",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Manhattan Beach Earthquake: What We Know After the 5.0 Quake and Aftershocks - Around Prague",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Parade Of Storms Targets Southern CA, Residents Urged To Prepare For Possible Evacuations - Patch",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "5.0 Quake Near Manhattan Beach Rattles L.A. - Briefs Finance",
+          "headline": "A magnitude 5.0 earthquake struck off the southern California coast, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport. | via ANC 24/7 Link to full story in the comments. - Facebook",
           "source": "Google News LA"
         },
         {
@@ -804,31 +816,23 @@
           "source": "Google News LA"
         },
         {
+          "headline": "\ud835\udc0c\ud835\udc1a\ud835\udc20\ud835\udc27\ud835\udc22\ud835\udc2d\ud835\udc2e\ud835\udc1d\ud835\udc1e \ud835\udfd3 \ud835\udc2a\ud835\udc2e\ud835\udc1a\ud835\udc24\ud835\udc1e \ud835\udc2c\ud835\udc21\ud835\udc1a\ud835\udc24\ud835\udc1e\ud835\udc2c \ud835\udc0b\ud835\udc28\ud835\udc2c \ud835\udc00\ud835\udc27\ud835\udc20\ud835\udc1e\ud835\udc25\ud835\udc1e\ud835\udc2c LOOK: Debris lies outside a house after a magnitude 5.0 earthquake struck off Manhattan Beach, California, on Saturday, Nov. 28. The quake occurred at about 9:30 a.m. Pacific time, roughly four miles off - Facebook",
+          "source": "Google News LA"
+        },
+        {
           "headline": "Strong Earthquake Shakes Los Angeles; No Early Reports of Damage - MyNewsLA.com",
           "source": "Google News LA"
         },
         {
+          "headline": "Storms Could Bring Flash Flooding and Tree-Toppling Winds to County - westsidecurrent.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Manhattan Beach Earthquake: What We Know After the 5.0 Quake and Aftershocks - Around Prague",
+          "source": "Google News LA"
+        },
+        {
           "headline": "No Reports of Damage in Riverside County After Earthquake Strikes LA - MyNewsLA.com",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "LAUSD blocks Google AI features in search - ABC7 Los Angeles",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Earthquake Today: Magnitude 5.0 Quake Strikes Off Manhattan Beach, Felt Across Southern California - Around Prague",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Happy Thanksgiving! We're thankful for the chance to serve this community every day, and for our neighbors, families and partners who make LA County home. The office will be closed Thursday, Nov. 26 and Friday, Nov. 27 in observance of the holiday. Wishi - Instagram",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Dramatic fire erupts at West Hollywood gas station after car crashes into gas pump; at least 3 vehicles engulfed in flames - ABC7 Los Angeles",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Reported shooting outside Inglewood Target prompts police response on Black Friday - ABC7 Los Angeles",
           "source": "Google News LA"
         }
       ],
