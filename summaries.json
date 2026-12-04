@@ -1,10 +1,54 @@
 {
-  "generated": "2026-12-04T12:52:37.912180+00:00",
-  "briefing": "8 AM",
+  "generated": "2026-12-04T22:24:18.892554+00:00",
+  "briefing": "5 PM",
   "columns": {
     "monrovia": {
-      "summary": "- Monrovia Christmas parade proceeds despite rainy weather conditions\n- Girl's cross country team competes in state championship\n- Christmas in Monrovia donations accepted through December 15\n- Santa tour returns to neighborhoods December 7",
+      "summary": "- Community Center closes Dec. 6 for major renovation project\n- Clean Power Alliance raises solar-battery rebate to $2,000\n- Fill the Sleigh toy drive Dec. 19 at MHS\n- Santa Tour returns to Monrovia neighborhoods Dec. 7",
       "headlines": [
+        {
+          "headline": "Best Float winners at Christmas Parade",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Clean Power Alliance raises base solar-battery rebate to $2,000",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Free carol sing-along at St. Luke's, Dec. 6",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Community Center contract awarded; building closes Dec. 6",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "City Hall closes at 4 p.m. Dec. 10",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Fill the Sleigh toy drive for local families at Monrovia High, Dec. 19",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Old Town carolers on Saturdays, carriage rides on Sundays",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Open Gym holiday closures start Dec. 4",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Monrovia school orchestras play holiday music at Santa Anita Mall, Dec. 6",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Bingo gala at Blair Inn to benefit preservation group, Dec. 13",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Coming Up in Monrovia",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Monrovia\u2019s Christmas parade is on, despite the rain",
           "source": "Monrovia Now"
@@ -42,51 +86,11 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "Free gravel and bags at Recreation Park for sandbags",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Parks foundation says donations helped 103 youth",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Meet Bon Bon, Pasadena Humane's sweet, blue-eyed Pet of the Week",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Storm Runoff at 8 a.m.",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "A Moment in Monrovia History: Reporting for Military Service on Myrtle Avenue, October 1941",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Historic walking tour of downtown set for Dec. 5",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Christmas in Monrovia donations run Dec. 1\u201315",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "First time ever! Monrovia Girl's Cross Country team competes in state championship",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Simulated gunfire, helicopters at Santa Anita tomorrow may be heard in Monrovia",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Dec. 5 Produce in the Park exchange canceled for rain",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "1,128 households got Thanksgiving staples; GivingTuesday fundraiser runs Dec. 1\u20133",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Santa Tour Returns To Monrovia Neighborhoods Dec. 7 - Patch",
+          "source": "Google News"
+        },
+        {
+          "headline": "Being diagnosed early with what could have been a fatal cancer saved my life - Orange County Register",
           "source": "Google News"
         },
         {
@@ -114,19 +118,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Man Clears Storm Drain in Flooded Parking Lot on His Way to Be with Wife in Labor During Deadly California Storm - People.com",
-          "source": "Google News"
-        },
-        {
           "headline": "Monrovia Community Center To Close Sunday For Renovation Project - Patch",
           "source": "Google News"
         },
         {
           "headline": "Eminence vs Monrovia Girls Basketball - Nov 25, 2026 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia Girls Varsity Basketball @ San Gabriel - MaxPreps",
           "source": "Google News"
         },
         {
@@ -142,8 +138,12 @@
           "source": "Google News"
         },
         {
-          "headline": "Zenas Lupus Drug Misses Primary Endpoint - Wisevoter",
-          "source": "Google News"
+          "headline": "6 LA County Restaurants Ranked Among Nation's Best New Eateries",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Actress Jaime Pressly Arrested On Suspicion Of DUI After Studio City Crash",
+          "source": "Patch Monrovia"
         },
         {
           "headline": "ICE Detains Influencer Behind LA River Rafting Stunt: Report",
@@ -151,14 +151,6 @@
         },
         {
           "headline": "Trump's LA Visit Could Throw Friday's Commute Into Chaos",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "Earthquake Strikes Off Manhattan Beach, Shaking Felt Across LA County: Update",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "Hundreds Of Animals Killed In Massive Levee Breach That Flooded SoCal Ranch",
           "source": "Patch Monrovia"
         },
         {
@@ -228,28 +220,28 @@
       ],
       "relevance": {
         "0": true,
-        "1": true,
+        "1": false,
         "2": true,
         "3": true,
-        "4": false,
+        "4": true,
         "5": true,
         "6": true,
         "7": true,
         "8": true,
         "9": true,
         "10": true,
-        "11": false,
+        "11": true,
         "12": true,
-        "13": true,
+        "13": false,
         "14": true,
-        "15": true,
+        "15": false,
         "16": true,
         "17": true,
         "18": true,
         "19": true,
         "20": true,
-        "21": true,
-        "22": false,
+        "21": false,
+        "22": true,
         "23": false,
         "24": false,
         "25": false,
@@ -257,23 +249,31 @@
         "27": false,
         "28": true,
         "29": false,
-        "30": false,
+        "30": true,
         "31": true,
         "32": true,
-        "33": true,
+        "33": false,
         "34": false,
         "35": false,
         "36": false,
         "37": false,
-        "38": false,
-        "39": false
+        "38": true,
+        "39": true
       }
     },
     "sgv": {
-      "summary": "- Heavy rain and thunderstorms raise flood risk across San Gabriel Valley Tuesday\n- San Gabriel Valley mayors demand LA Metro address homeless crime on A Line\n- Habitat for Humanity rebuilds Altadena homes with AEG volunteer support\n- Rio Hondo Prep football falls short of fourth consecutive CIF-SS title",
+      "summary": "- SGV mayors demand Metro address homeless, graffiti, crime on A Line trains\n- Heavy rain raises flood risk across Pasadena and San Gabriel Valley Tuesday\n- LACoFD expands life-saving prehospital blood program to San Gabriel Valley communities\n- Strong thunderstorms expected in Eastern San Gabriel Mountains, Valley Tuesday morning",
       "headlines": [
         {
-          "headline": "San Gabriel Valley Boys Athlete of the Week: Aaron Rojas, San Gabriel - San Gabriel Valley Tribune",
+          "headline": "San Gabriel Valley mayors decry homeless riders, graffiti, crime on A Line trains - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "LACoFD Expands Life-Saving Prehospital Blood Program to San Gabriel Valley - Fire Department - Los Angeles County (.gov)",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "San Gabriel Valley mayors urge Metro to address homeless concerns at A Line stations - CBS News",
           "source": "Google News SGV"
         },
         {
@@ -281,35 +281,27 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Valley girls flag football players talk about the upcoming all-star game - CBS News",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "San Gabriel Valley Habitat for Humanity teams with AEG volunteers to rebuild Altadena homes - Pasadena Star News",
           "source": "Google News SGV"
         },
         {
-          "headline": "Weather alert for strong thunderstorms in Eastern San Gabriel Mountains and San Gabriel Valley Tuesday morning - Press Telegram",
+          "headline": "San Gabriel Valley Dental Society to Install New President at Inaugural Pasadena Gala - Pasadena Now",
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Valley mayors decry homeless riders, graffiti, crime on A Line trains - San Gabriel Valley Tribune",
+          "headline": "Weather alert for strong thunderstorms in Eastern San Gabriel Mountains and San Gabriel Valley Tuesday morning - Long Beach Press-Telegram",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "San Gabriel Valley Boys Athlete of the Week: Aaron Rojas, San Gabriel - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "San Gabriel Valley girls flag football players talk about the upcoming all-star game - CBS News",
           "source": "Google News SGV"
         },
         {
           "headline": "San Gabriel Valley mayors urge LA Metro to address homeless concerns on A Line - CBS News",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "San Gabriel Valley Holiday Tree Lightings: 2026 Guide - ColoradoBoulevard.net",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Pasadena | California, Map, History, & Facts - Britannica",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "San Gabriel Valley mayors urge Metro to address homeless concerns at A Line stations - CBS News",
           "source": "Google News SGV"
         },
         {
@@ -321,11 +313,23 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "Things to do in the San Gabriel Valley area, Dec. 4-12 - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "710 Freeway flooded, closed in Long Beach - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
+          "headline": "San Gabriel football hopes to reach state championships for second time in 5 years - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "Meet Bon Bon, Marlin and Camille, this week\u2019s Pets of the Week in the San Gabriel Valley - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Overnight 605 freeway closures set in El Monte - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -337,60 +341,76 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "High school football: Scores from Friday\u2019s finals, schedule for Saturday - San Gabriel Valley Tribune",
+          "headline": "Rain or Shine, San Gabriel\u2019s Holiday Magic Is On: Indoors! - ColoradoBoulevard.net",
           "source": "Google News SGV"
         },
         {
-          "headline": "Carter Sweazie gives UCLA football strength through fatherly love - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
+          "headline": "Rep. Judy Chu to Honor Student App Developers at Caltech Ceremony Saturday",
+          "source": "Pasadena Now"
         },
         {
-          "headline": "Veteran character actor Chi McBride dies at 65 - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
+          "headline": "Council Narrows Field for Pasadena\u2019s Next City Manager, Announcement Expected Within Weeks",
+          "source": "Pasadena Now"
         },
         {
-          "headline": "Holiday season arrives in Claremont - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
+          "headline": "City Council Committee to Revisit Undergrounding of Power Lines in January",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena Chamber of Commerce Will Honor Tournament of Roses President Terry Madigan at Annual President\u2019s Breakfast",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena Heritage to Explore Feminist Legacy of Architect Julia Morgan, Designer of Pasadena\u2019s Historic YWCA",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Design Commission Denies North Lake Avenue Project\u2019s All-One-Bedroom Affordable Units",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena to Warm Gradually Through Next Week Under Sunny, Dry Skies",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "City Issues 56 ADU Permits in Fiscal Year Through October, Down 32% From Last Year",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Raymond Avenue Undergrounding Work to Continue Through Construction Moratorium, Dec. 14 to 23",
+          "source": "Pasadena Now"
         },
         {
           "headline": "Fire Chief Augustin Urges Caution With Holiday Lights, Trees and Candles",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Parks Department to Hear Input on Lawn Bowling Clubhouse and Pickleball Expansion for State Grant Bid",
-          "source": "Pasadena Now"
+          "headline": "Pasadena RSD Open House Brings Renters, Property Owners and Community Together",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Water and Power Line Crew Places Fifth in Municipal Division at International Lineman\u2019s Rodeo",
-          "source": "Pasadena Now"
+          "headline": "Movie Review | La Bola Negra",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Police and Volunteers Help Salvation Army Deliver Nearly 500 Thanksgiving Meals Across Pasadena",
-          "source": "Pasadena Now"
+          "headline": "Pasadena Audubon Society to Become Pasadena Bird Alliance",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Drive-Thru E-Waste Collection and Document Shredding Set for Saturday at Brookside Park",
-          "source": "Pasadena Now"
+          "headline": "Pasadena E\u2011Waste Drive\u2011Thru Set for December 5",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "County Commission Says Hate Crimes Fell 12% in 2025",
-          "source": "Pasadena Now"
+          "headline": "Santa to Help Light South Pasadena\u2019s Holiday Tree and Menorah",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Prang\u2019s Office Announces Fourth-Term Oath for County Assessor Serving Pasadena",
-          "source": "Pasadena Now"
+          "headline": "Pasadena Holiday Boutique to Benefit ICE-Impacted Families",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Pasadena Tournament of Roses Offers Sneak Peek of Six Floats",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Pasadena City Council Finance Committee Cancels Dec. 8 Meeting",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "JPL-Led Europa Clipper Set for Close Earth Flyby on Journey to Jupiter",
-          "source": "Pasadena Now"
+          "headline": "Arroyo Singers to Present Holiday Concert in Arcadia",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Gather in the (Alt) Holiday Spirit at Pasadena\u2019s Mesmer Mesmer",
@@ -413,67 +433,11 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "Rosemont Preserve Opens Trails for Community Walks in La Crescenta",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "What To Do This Weekend: December 4-6, 2026",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Upper Hastings Ranch: From Rancho to Holiday Tradition",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "News Fit for Print: The December Issue Is Here",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "20 Puppies Found in Storm Get Emergency Care at Pasadena Humane",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Two Seasonal Children\u2019s Storytimes at Vroman\u2019s in Pasadena",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Alhambra Shines Bright for the Holidays",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+          "headline": "New York City police officers help save unresponsive baby after recent CPR training",
           "source": "ABC7"
         },
         {
-          "headline": "Dad, sons charged with torturing, killing dozens of black bears in North Carolina, prosecutors say",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
-          "source": "ABC7"
-        },
-        {
-          "headline": "NYC teen's viral reaction captures moment he earned full ride to Penn",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Lindsay Clancy's lawyers claim holdout juror 'hijacked' deliberations in opening appeal brief",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Judge orders release of Princeton grad student detained by ICE",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Hanukkah 2026: Everything you need to know about the Jewish holiday",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Dangerous toys doctors warn parents to watch for this holiday season",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Trump says he could 'very easily' change his mind on Jensen Huang",
+          "headline": "Hakeem Jeffries details first call with Trump as speaker-designate",
           "source": "ABC7"
         },
         {
@@ -481,43 +445,71 @@
           "source": "ABC7"
         },
         {
-          "headline": "Canadian tourist injured in crocodile attack on Mexico beach",
+          "headline": "Robert Downey Jr. and Marvel co-stars receive thunderous applause during 'Doomsday' press tour",
           "source": "ABC7"
         },
         {
-          "headline": "Influencer who rafted down LA River during powerful storm detained by ICE",
+          "headline": "Chef assaulted on New York City subway platform declared dead: Brooklyn DA",
           "source": "ABC7"
         },
         {
-          "headline": "LAPD sergeant arrested on suspicion of workers' compensation fraud",
+          "headline": "Russia news today: 5 workers killed in explosion, fire at Russian nuclear weapons research center in Sarov; Ukraine says not involved",
           "source": "ABC7"
         },
         {
-          "headline": "\ufeff4 charged with embezzling $9M in Huntington Park aquatic center scheme; 3 city leaders arrested",
+          "headline": "3.3 billion gallons of water captured during recent storm, LADWP says",
           "source": "ABC7"
         },
         {
-          "headline": "Dry weekend ahead for Southern California, but nights will stay chilly",
+          "headline": "Judge allows Kennedy Center closure, renovation to proceed",
           "source": "ABC7"
         },
         {
-          "headline": "Ad Council Public Service Award Dinner raises $10M",
+          "headline": "Astoria stabbing today: Jareem Wheeler carries out LIC Bagel shop murder in front of victim's children, jumps in front of train at Broadway station, police say",
           "source": "ABC7"
         },
         {
-          "headline": "4.0 magnitude earthquake strikes off coast of Manhattan Beach, days after 5.0 quake, USGS says",
+          "headline": "Sewage spills trigger ocean water warnings along SoCal coastline",
           "source": "ABC7"
         },
         {
-          "headline": "California attorney general says state's death penalty is unconstitutional, won't defend it",
+          "headline": "Massive tree topples onto parked car near USC, branches block entire street",
           "source": "ABC7"
         },
         {
-          "headline": "Man stabs family members and officer before being shot to death by injured officer in Fresno: Police",
+          "headline": "Disney and Blue Star Families transform Camp Pendleton into holiday wonderland for military children",
           "source": "ABC7"
         },
         {
-          "headline": "Shaquille O'Neal stars in ABC reality show 'Can You Hide... Shaq?' hosted by Nicole Byer",
+          "headline": "Nidal Hasan execution: Supreme Court won\u2019t halt firing squad execution of man who killed 13 people at Fort Hood",
+          "source": "ABC7"
+        },
+        {
+          "headline": "New York records 2nd measles death in unvaccinated child: Officials",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Trump says he could 'very easily' change his mind on Jensen Huang",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Parents of San Jose State University grad Colin Kang file lawsuit against Vail Resorts after son dies at Northstar in Tahoe: report",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Carteret, New Jersey, family fighting plan to turn their home into parking lot",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Trump will bring his brand of 'peace through strength' to a defense forum at the Reagan Library in California",
+          "source": "ABC7"
+        },
+        {
+          "headline": "5 deputies, child shot amid SWAT response in Texas; suspect dead: officials",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Dad, sons charged with torturing, killing dozens of black bears in North Carolina, prosecutors say",
           "source": "ABC7"
         }
       ],
@@ -529,13 +521,13 @@
         "4": true,
         "5": true,
         "6": true,
-        "7": true,
+        "7": false,
         "8": false,
         "9": true,
         "10": true,
-        "11": true,
-        "12": false,
-        "13": true,
+        "11": false,
+        "12": true,
+        "13": false,
         "14": false,
         "15": true,
         "16": true,
@@ -543,72 +535,56 @@
         "18": false,
         "19": true,
         "20": false,
-        "21": false,
-        "22": false,
+        "21": true,
+        "22": true,
         "23": true,
         "24": true,
-        "25": false,
-        "26": false,
+        "25": true,
+        "26": true,
         "27": true,
         "28": true,
-        "29": false,
+        "29": true,
         "30": true,
-        "31": true,
+        "31": false,
         "32": true,
         "33": true,
-        "34": false,
+        "34": true,
         "35": true,
-        "36": false,
+        "36": true,
         "37": true,
         "38": false,
         "39": true
       }
     },
     "county": {
-      "summary": "- LAX People Mover contractor sues city over $1B budget overrun\n- LA City Council allocates $1.5M motel vouchers following major storm\n- Four arrested in alleged $9M Huntington Park aquatic center corruption\n- Caltrans shores up hillsides along 101 Freeway after emergency declaration",
+      "summary": "- Cal State faculty strike begins February 1 without new contract agreement\n- LAX People Mover deal unclear; opening timeline still unresolved\n- Unhoused callers waited 5 hours seeking shelter during winter storm\n- 4 arrested in alleged $9M Huntington Park aquatic center corruption scheme",
       "headlines": [
-        {
-          "headline": "New deal on LAX People Mover dodges key deadline. Opening for long-delayed train still unclear",
-          "source": "LAist"
-        },
-        {
-          "headline": "What\u2019s behind the latest LAX People Mover delay?",
-          "source": "LAist"
-        },
-        {
-          "headline": "More delays: LAX train contractor buys more time for testing",
-          "source": "LAist"
-        },
-        {
-          "headline": "The LAX People Mover is nearly $1B over budget. Now its contractor is suing the city",
-          "source": "LAist"
-        },
-        {
-          "headline": "Senate votes to revoke California rule that cuts pollution from ships at its ports",
-          "source": "LAist"
-        },
-        {
-          "headline": "LA City Council moves $1.5M to motel vouchers after major storm left many without shelter beds",
-          "source": "LAist"
-        },
         {
           "headline": "A 30-foot wall of trash looms in the Mojave Desert. Why won\u2019t anyone clean it up?",
           "source": "LAist"
         },
         {
-          "headline": "A quake with a 4.0 magnitude struck near Manhattan Beach days after larger earthquake",
+          "headline": "Cal State faculty say strike begins February 1 if there\u2019s no new contract",
           "source": "LAist"
         },
         {
-          "headline": "Bonta says California\u2019s death penalty is unconstitutional, won\u2019t defend it",
+          "headline": "New deal on LAX People Mover dodges key deadline. Opening for long-delayed train still unclear",
           "source": "LAist"
         },
         {
-          "headline": "How much rain was that? Records broken in Long Beach and Lancaster",
+          "headline": "Unhoused callers to 211LA shelter hotline waited up to 5 hours for help during winter storm",
           "source": "LAist"
         },
         {
-          "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+          "headline": "Trump administration says it will not remove John Wayne's name from federal aviation maps",
+          "source": "LAist"
+        },
+        {
+          "headline": "The El Ni\u00f1o storms battering California's coast are a window into its climate future",
+          "source": "LAist"
+        },
+        {
+          "headline": "East LA\u2019s ICE-free zone can\u2019t be enforced without signs, official says. So why aren\u2019t they up yet?",
           "source": "LAist"
         },
         {
@@ -616,27 +592,27 @@
           "source": "LAist"
         },
         {
-          "headline": "Screen-free tweens try their hand at Dungeons & Dragons",
+          "headline": "Can a steakhouse work without the steak? This Venice restaurant thinks so",
           "source": "LAist"
         },
         {
-          "headline": "Feature: A new book on Frank Capra examines his films and his life",
+          "headline": "Boba Bear in Koreatown is opening the door to your favorite geek franchises",
           "source": "LAist"
         },
         {
-          "headline": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+          "headline": "The secret ingredient at LA's best bars? A bottle you can't buy",
           "source": "LAist"
         },
         {
-          "headline": "Explore LA \u2014 mementos, accessories and an app inspired by SoCal",
+          "headline": "Purrfect picks for pets and those who love them",
           "source": "LAist"
         },
         {
-          "headline": "AirTalk host Larry Mantle's book recommendations",
+          "headline": "Books for young readers from preschool to high school",
           "source": "LAist"
         },
         {
-          "headline": "Smart picks for those anticipating a wet and rainy El Ni\u00f1o",
+          "headline": "10 food-related gifts that exude LA this holiday season",
           "source": "LAist"
         },
         {
@@ -646,6 +622,34 @@
         {
           "headline": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
           "source": "LAist"
+        },
+        {
+          "headline": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+          "source": "LAist"
+        },
+        {
+          "headline": "East LA\u2019s ICE-free zone can\u2019t be enforced without signs, official says. So why aren\u2019t they up yet?",
+          "source": "LAist"
+        },
+        {
+          "headline": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
+          "source": "LAist"
+        },
+        {
+          "headline": "Bonta says California\u2019s death penalty is unconstitutional, won\u2019t defend it",
+          "source": "LAist"
+        },
+        {
+          "headline": "Jaime Pressly arrested for DUI in Los Angeles: LAPD",
+          "source": "Fox 11 LA"
+        },
+        {
+          "headline": "Trump to speak at Reagan National Defense Forum in Simi Valley",
+          "source": "Fox 11 LA"
+        },
+        {
+          "headline": "Sewage spills prompt widespread beach closures across Ventura County, Malibu",
+          "source": "Fox 11 LA"
         },
         {
           "headline": "Content creator behind risky LA River rafting stunt arrested by ICE for overstaying visa",
@@ -665,18 +669,6 @@
         },
         {
           "headline": "Super Bowl LXI: NFL announces LA event lineup",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "4.0 magnitude earthquake strikes near Manhattan Beach",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "LA crypto dealer kidnapped in $108K robbery; 4 indicted",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "Caltrans crews work to shore up hillsides along 101 Freeway after emergency declaration",
           "source": "Fox 11 LA"
         },
         {
@@ -712,23 +704,23 @@
           "source": "Fox 11 LA"
         },
         {
-          "headline": "Parents sue North Carolina dental center after 2-year-old dies",
+          "headline": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix",
           "source": "Fox 11 LA"
         },
         {
-          "headline": "New prostate cancer guidelines could worsen estrogen patch shortage",
+          "headline": "Supreme Court won't stop Nidal Hasan's execution for Fort Hood massacre",
           "source": "Fox 11 LA"
         },
         {
-          "headline": "Fort Hood shooter Nidal Hasan appeals to Supreme Court to stop Saturday execution",
+          "headline": "Four deputies shot in Texas during 'hostage' incident, sheriff says",
           "source": "Fox 11 LA"
         },
         {
-          "headline": "Trump administration proposes major changes to school lunches: What to know",
+          "headline": "Major tech companies urge immediate action following alarming NSA advisory",
           "source": "Fox 11 LA"
         },
         {
-          "headline": "60-Year-Old Motorcyclist Killed in Collision Near Lake Los Angeles",
+          "headline": "Holiday Drive Benefiting Youth Foster Care Set for Monday in La Quinta",
           "source": "MyNewsLA"
         },
         {
@@ -736,39 +728,39 @@
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man Arrested on Suspicion of Hate Crime and Vandalizing Menorah in Irvine",
+          "headline": "Malibu Beach Closure Expanded After Wastewater Release",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man, 33, Taken Into Custody In Connection With Fatal Hit-and-Run",
+          "headline": "State Declares Citrus Quarantine Zone Around Hemet Area to Contain Pests",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man Pleads Guilty in Deadly Pursuit",
+          "headline": "George Takei Pavilion Signage Unveiled at JANM",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man Gets 30 Years for Sex Trafficking",
+          "headline": "Insurers Warned Against Misleading Wildfire Survivors",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man Who Rafted Down LA River Taken Into Custody",
+          "headline": "Lynwood Metal Finisher Ordered to Cut Chromium Emissions",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Torrance Doctor Pleads Guilty to $10M Health Care Fraud Scheme",
+          "headline": "Police Investigate Possible Hazardous Device in Desert Hot Springs",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Former Sheriff\u2019s Deputy Sentenced to Prison in Jail Smuggling Case",
+          "headline": "Ex-President of LACo-Based Union Sentenced to Prison for Role in $272K Fraud",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Storm-Rescued Puppies Need Donations, Foster Homes",
+          "headline": "Three Ordered Released O/R in Alleged Huntington Park Corruption Case",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Man Who Rafted Down LA River Taken into Custody",
+          "headline": "Irvine Named OC Top Workplace for 6th Consecutive Year",
           "source": "MyNewsLA"
         },
         {
@@ -776,7 +768,11 @@
           "source": "Google News LA"
         },
         {
-          "headline": "3.1-magnitude earthquake shakes Los Angeles County near Compton, USGS says - KCRA",
+          "headline": "Health Care Drives Los Angeles County Job Growth as Other Industries Shed 11,000 Jobs - Pasadena Now",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "December is National Impaired Driving Prevention Month.\n\nAs we celebrate the holidays with family and friends, the Los Angeles County Sheriff\u2019s Department reminds everyone to plan ahead and celebrate responsibly.\nIf you plan to drink, designate a sober driver or arrange for a rideshare. Never get behind the wheel while under the influence of alcohol or drugs, and don\u2019t let friends or family members drive impaired.\n\nImpaired driving is preventable. A little planning can save a life.\nEnjoy the holidays, stay safe, and make sure everyone gets home safely. - Facebook",
           "source": "Google News LA"
         },
         {
@@ -784,15 +780,15 @@
           "source": "Google News LA"
         },
         {
+          "headline": "Sewage Spill Closes Four L.A. County Beaches - SCVNews.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "LA County Hate Crimes Decline, but Attacks Against Asians and Immigrants Surge - American Community Media",
+          "source": "Google News LA"
+        },
+        {
           "headline": "Anti-Latino Hate Crimes Hit Record High in LA County Despite Overall Decline - Santa Monica Daily Press",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Today, the Los Angeles County Sheriff\u2019s Department Hate Crimes Task Force hosted its annual Hate Crime Coordinator Training, reaffirming our commitment to strengthening our efforts to recognize, investigate, and prevent hate-motivated crimes throughout Los Angeles County.\n\nThe training began with welcoming remarks from Chief Jose G. Mendoza and Hate Crime Coordinator Detective Hodaya Doherty.\n\nHate Crime Coordinators and representatives from each LASD station, along with representatives from outside law enforcement agencies, participated in this important training and collaborative discussion.\n\nA panel discussion focused on Strengthening Multi-Agency Hate Crime Response Through Effective Investigation, Victim/Survivor Support, and Robust Prosecution.\n\nPanel members included:\n\u2022 Detective Hodaya Doherty, Hate Crimes Coordinator, LASD Major Crimes Bureau\n\u2022 Head Deputy District Attorney Paul Kim, Hate Crimes Prosecutor, Los Angeles County District Attorney\u2019s Office\n\u2022 Supervising Victim Ser - Facebook",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Storm emergency limits rent increases in Los Angeles and Ventura counties - The California Apartment Association",
           "source": "Google News LA"
         },
         {
@@ -800,19 +796,19 @@
           "source": "Google News LA"
         },
         {
-          "headline": "LA County Assessor Jeff Prang to Be Sworn in By Judge-elect Tal K. Valbuena on Friday - CityWatch LA",
+          "headline": "Inside LADA - Los Angeles District Attorney's Office (.gov)",
           "source": "Google News LA"
         },
         {
-          "headline": "ICE arrests and sightings across LA County, Nov. 25\u2013Dec. 3 - LA Public Press",
+          "headline": "Lost LA History: The 1932 Olympic Village in View Park - Santa Monica Daily Press",
           "source": "Google News LA"
         },
         {
-          "headline": "Landfill eruption exposes cracks in Los Angeles County emergency response - Smart Cities Dive",
+          "headline": "Sewage spills trigger ocean water warnings along SoCal coastline - ABC7 Los Angeles",
           "source": "Google News LA"
         },
         {
-          "headline": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe - myMotherLode.com",
+          "headline": "County Commission Says Hate Crimes Fell 12% in 2025 \n\nA new Los Angeles County report shows that hate crimes declined countywide but reached record levels in several categories. \n---> https://pasadenanow.com/main/county-commission-says-hate-crimes-fell-12-in-2025 - Facebook",
           "source": "Google News LA"
         },
         {
@@ -820,35 +816,31 @@
           "source": "Google News LA"
         },
         {
-          "headline": "California opens world\u2019s largest wildlife crossing, delivering on Governor Newsom\u2019s promise to build more, faster - California State Portal | CA.gov",
+          "headline": "Sewage spills trigger ocean water warnings along Malibu coastline, Belmont Pier in Long Beach - ABC7 Los Angeles",
           "source": "Google News LA"
         },
         {
-          "headline": "L.A. County closes Malibu-area beaches after Ventura County sewage release - Santa Monica Daily Press",
+          "headline": "Today, the Los Angeles County Sheriff\u2019s Department Hate Crimes Task Force hosted its annual Hate Crime Coordinator Training, reaffirming our commitment to strengthening our efforts to recognize, investigate, and prevent hate-motivated crimes throughout Los Angeles County.\n\nThe training began with welcoming remarks from Chief Jose G. Mendoza and Hate Crime Coordinator Detective Hodaya Doherty.\n\nHate Crime Coordinators and representatives from each LASD station, along with representatives from outside law enforcement agencies, participated in this important training and collaborative discussion.\n\nA panel discussion focused on Strengthening Multi-Agency Hate Crime Response Through Effective Investigation, Victim/Survivor Support, and Robust Prosecution.\n\nPanel members included:\n\u2022 Detective Hodaya Doherty, Hate Crimes Coordinator, LASD Major Crimes Bureau\n\u2022 Head Deputy District Attorney Paul Kim, Hate Crimes Prosecutor, Los Angeles County District Attorney\u2019s Office\n\u2022 Supervising Victim Ser - Facebook",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "LAHSA Opens Volunteer Registration for 2027 Greater Los Angeles Homeless Count - SCVNews.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "LA County Assessor Jeff Prang to Be Sworn in By Judge-elect Tal K. Valbuena on Friday - CityWatch LA",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Storm emergency limits rent increases in Los Angeles and Ventura counties - The California Apartment Association",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Board of Supes Appoints Final Members of Inaugural Ethics Commission - SCVNews.com",
           "source": "Google News LA"
         },
         {
           "headline": "LAPD sergeant arrested on suspicion of workers' compensation fraud - ABC7 Los Angeles",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "LAPD sergeant arrested on suspicion of workers' compensation fraud - ABC7 Los Angeles",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Go Metro to Botas y Rave in the Park and the best December events in Los Angeles: December 4-6 - LA Metro",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Glendale sexual battery suspect arrested after leading officers on pursuit - KTLA",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Scattered Showers Hit Los Angeles County as Massive Storm Approaches - GovTech",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Heavy rain is spreading through Los Angeles County and will continue into the evening hours. Expect lots of road flooding and delays. Avoid the roads. - Facebook",
           "source": "Google News LA"
         }
       ],
