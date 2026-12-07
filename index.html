@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="local-apple-touch-icon.png">
 <link rel="icon" href="local-favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="local-icon.svg">
@@ -20,6 +23,7 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
+  color-scheme: dark;
   --bg-root: #050607;
   --bg-panel: #0b0d0f;
   --bg-card: #10131a;
@@ -45,7 +49,7 @@
   --monrovia: #22c55e;
   --sgv: #3b82f6;
   --county: #a855f7;
-  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font: system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', 'Consolas', 'SF Mono', monospace;
   --radius: 4px;
   --scanline-color: rgba(0,0,0,0.03);
@@ -58,6 +62,7 @@
 
 /* ── LIGHT MODE ── */
 html.light {
+  color-scheme: light;
   --bg-root: #f0f1f3;
   --bg-panel: #ffffff;
   --bg-card: #f7f8fa;
@@ -104,7 +109,6 @@ body {
   padding-right: env(safe-area-inset-right, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
   line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
 }
 
 /* Scanline overlay */
@@ -208,7 +212,8 @@ body::after {
   border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  min-width: 0;
+  overflow-x: clip;
 }
 
 .column:last-child { border-right: none; }
@@ -335,7 +340,8 @@ body::after {
   cursor: pointer;
   list-style: none;
 }
-.hidden-drawer > summary::-webkit-details-marker { display: none; }
+.hidden-drawer > summary::marker,
+.hidden-drawer > summary::-webkit-details-marker { display: none; content: ''; }
 .hidden-drawer > summary::after { content: ' \25B8'; }
 .hidden-drawer[open] > summary::after { content: ' \25BE'; }
 .hidden-drawer > summary:hover { color: var(--text-secondary); }
@@ -637,10 +643,23 @@ body::after {
 }
 
 /* ── SCROLLBAR ── */
-::-webkit-scrollbar { width: 4px; height: 4px; }
-::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
-::-webkit-scrollbar-thumb:hover { background: var(--border-bright); }
+html, .col-body, .upcoming-items {
+  --scrollbar-thumb: var(--border-bright);
+  --scrollbar-track: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+@supports not (scrollbar-color: auto) {
+  html, .col-body, .upcoming-items { scrollbar-width: auto; }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+  ::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton, .loading-text::after { animation: none; }
+}
 
 /* ── TOOLBAR ── */
 .toolbar-row {
@@ -675,7 +694,8 @@ body::after {
 /* News opens in the page flow, directly below its summary. */
 .news-dropdown { width: min(100%, 400px); }
 .news-dropdown > summary { width: fit-content; list-style: none; min-height: 36px; }
-.news-dropdown > summary::-webkit-details-marker { display: none; }
+.news-dropdown > summary::marker,
+.news-dropdown > summary::-webkit-details-marker { display: none; content: ''; }
 .news-arrow { display: inline-block; transition: transform 0.15s; }
 .news-dropdown[open] .news-arrow { transform: rotate(90deg); }
 .news-dropdown[open] > summary { border-color: var(--cyan); color: var(--cyan); }
@@ -846,7 +866,11 @@ if (window.matchMedia('(display-mode: standalone)').matches || navigator.standal
 }
 // Apply saved theme before render to prevent flash (storage can be blocked)
 try {
-  if (localStorage.getItem('sitaware-theme') === 'light') document.documentElement.classList.add('light');
+  if (localStorage.getItem('sitaware-theme') === 'light') {
+    document.documentElement.classList.add('light');
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.content = '#ffffff';
+  }
 } catch (e) {}
 </script>
 </head>
@@ -976,9 +1000,11 @@ try {
 <script>
 // Theme toggle
 function syncThemeButton() {
+  var isLight = document.documentElement.classList.contains('light');
+  var tc = document.querySelector('meta[name="theme-color"]');
+  if (tc) tc.content = isLight ? '#ffffff' : '#0b0d0f';
   var btn = document.getElementById('theme-toggle');
   if (!btn) return;
-  var isLight = document.documentElement.classList.contains('light');
   btn.innerHTML = isLight ? '&#9728;' : '&#9790;';
   btn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
 }
@@ -1016,7 +1042,7 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
   // named Oscar), 'billboard chart' (not billboard zoning), and named racing series
   // (not street-racing crashes).
   const FILTER_KEYWORDS = [
-    'dodger', 'laker', 'clipper', 'charger', 'rams ', "rams'", 'angels ',
+    'dodger', 'laker', 'clippers ', 'chargers ', 'rams ', 'angels ',
     'galaxy ', 'lafc ', 'la sparks', 'kings ', 'ducks ', 'padres',
     'nfl', 'nba', 'mlb', 'nhl', 'mls', 'wnba', 'ncaa',
     'touchdown', 'home run', 'playoff', 'draft pick', 'free agent',
@@ -1054,9 +1080,21 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
   }
 
   // Returns a Date, or null when the feed's date string can't be parsed.
+  // Normalizes space-separated UTC timestamps ("YYYY-MM-DD HH:MM:SS") returned by
+  // rss2json so WebKit/Safari parses them instead of returning Invalid Date.
   function toDate(value) {
+    if (typeof value === 'string' && /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(value.trim())) {
+      value = value.trim().replace(' ', 'T') + 'Z';
+    }
     const d = new Date(value);
     return isNaN(d.getTime()) ? null : d;
+  }
+
+  function decodeHtmlEntities(str) {
+    if (!str || str.indexOf('&') === -1) return str || '';
+    const el = document.createElement('textarea');
+    el.innerHTML = str;
+    return el.value;
   }
 
   function timeOf(date) {
@@ -1204,7 +1242,7 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
           if (data.status !== 'ok') throw new Error(data.message || 'rss2json error');
           return (data.items || []).map(function(item) {
             return {
-              title: item.title || '',
+              title: decodeHtmlEntities(item.title || '').trim(),
               link: item.link || '',
               pubDate: item.pubDate ? toDate(item.pubDate) : new Date()
             };
@@ -1453,8 +1491,13 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
       var tempC = p.temperature.value;
       var tempF = Math.round(tempC * 9 / 5 + 32);
       var desc = p.textDescription || 'N/A';
-      var windSpd = (p.windSpeed && p.windSpeed.value != null) ? Math.round(p.windSpeed.value * 0.621371) : '--';
+      var windSpd = null;
+      if (p.windSpeed && p.windSpeed.value != null) {
+        var windFactor = p.windSpeed.unitCode === 'wmoUnit:m_s-1' ? 2.23694 : 0.621371;
+        windSpd = Math.round(p.windSpeed.value * windFactor);
+      }
       var windDir = (p.windDirection && p.windDirection.value != null) ? degToCompass(p.windDirection.value) : '';
+      var windText = windSpd != null ? ((windDir ? windDir + ' ' : '') + windSpd + ' mph') : '--';
       var humidity = (p.relativeHumidity && p.relativeHumidity.value != null) ? Math.round(p.relativeHumidity.value) : '--';
       var dewC = p.dewpoint ? p.dewpoint.value : null;
       var dewF = dewC != null ? Math.round(dewC * 9 / 5 + 32) : '--';
@@ -1471,7 +1514,7 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
         '<div class="wx-current-temp">' + tempF + '<span class="unit">&deg;F</span></div>' +
         '<div class="wx-current-desc">' + escHtml(desc) + '</div>' +
         '<div class="wx-current-details">' +
-          '<span class="wx-detail-label">Wind</span><span class="wx-detail-value">' + windDir + ' ' + windSpd + ' mph</span>' +
+          '<span class="wx-detail-label">Wind</span><span class="wx-detail-value">' + windText + '</span>' +
           '<span class="wx-detail-label">Humidity</span><span class="wx-detail-value">' + humidity + '%</span>' +
           '<span class="wx-detail-label">Dewpoint</span><span class="wx-detail-value">' + dewF + '&deg;F</span>' +
           '<span class="wx-detail-label">Visibility</span><span class="wx-detail-value">' + vis + ' mi</span>' +
@@ -1516,7 +1559,7 @@ document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
       });
 
       groups.slice(0, 4).forEach(function(group, gi) {
-        var label = gi === 0 ? 'Today' : group[0].name.replace(/ Night$/, '');
+        var label = gi === 0 ? 'Today' : (group[0].name || '').replace(/ Night$/, '');
         html += '<div class="forecast-day-group"><div class="forecast-day-label">' + escHtml(label) + '</div>';
         group.forEach(function(p) {
           var isNight = p.isDaytime === false;

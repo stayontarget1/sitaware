@@ -1,0 +1,20 @@
+{
+  "name": "Local",
+  "short_name": "Local",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050607",
+  "theme_color": "#0b0d0f",
+  "icons": [
+    {
+      "src": "local-apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "local-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

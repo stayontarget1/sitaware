@@ -8,13 +8,17 @@ so it isn't fetched here. The output file keeps its old name, summaries.json.
 import json
 import os
 import sys
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen, Request
 
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = "claude-haiku-4-5-20251001"
-SUMMARIES_FILE = "summaries.json"
+SUMMARIES_FILE = Path(__file__).resolve().parent.parent / "summaries.json"
+MAX_FEED_BYTES = 2 * 1024 * 1024  # 2 MB cap per feed
 
 # Keep these feed lists in step with loadMonrovia() / loadSgv() in index.html.
 COLUMNS = {
@@ -45,7 +49,7 @@ def fetch_feed(url, timeout=15):
     try:
         req = Request(url, headers={"User-Agent": "SITAWARE-Bot/1.0"})
         with urlopen(req, timeout=timeout) as resp:
-            data = resp.read()
+            data = resp.read(MAX_FEED_BYTES)
         root = ET.fromstring(data)
         # RSS 2.0
         for item in root.findall(".//item"):
@@ -70,8 +74,8 @@ def fetch_feed(url, timeout=15):
     return headlines[:20]  # Cap at 20 per feed
 
 
-def call_anthropic(prompt, max_tokens=1024):
-    """Call the Anthropic API and return the text response."""
+def call_anthropic(prompt, max_tokens=1024, retries=3):
+    """Call the Anthropic API with retry on transient errors and return the text response."""
     body = json.dumps({
         "model": MODEL,
         "max_tokens": max_tokens,
@@ -82,25 +86,58 @@ def call_anthropic(prompt, max_tokens=1024):
         "x-api-key": ANTHROPIC_API_KEY,
         "anthropic-version": "2023-06-01",
     })
-    with urlopen(req, timeout=30) as resp:
-        result = json.loads(resp.read())
-    return result["content"][0]["text"]
+    last_err = None
+    for attempt in range(retries):
+        try:
+            with urlopen(req, timeout=30) as resp:
+                result = json.loads(resp.read())
+            text = "".join(
+                block.get("text", "")
+                for block in result.get("content", [])
+                if block.get("type") == "text"
+            )
+            if not text:
+                raise ValueError(f"Empty text response from Anthropic: {result}")
+            return text
+        except HTTPError as e:
+            err_body = ""
+            try:
+                err_body = e.read(1024).decode("utf-8", errors="replace")
+            except Exception:
+                pass
+            last_err = RuntimeError(f"HTTP {e.code}: {err_body or e.reason}")
+            if e.code in (429, 500, 502, 503, 529) and attempt < retries - 1:
+                time.sleep(2 ** attempt)
+                continue
+            raise last_err from e
+        except URLError as e:
+            last_err = e
+            if attempt < retries - 1:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+    raise last_err
 
 
-def classify_relevance(column_label, headlines):
+def classify_relevance(column_label, headline_items):
     """Classify each headline as relevant or not for the given area."""
-    if not headlines:
+    if not headline_items:
         return {}
-    # Classify every headline: the page only hides items explicitly marked false,
-    # so any headline left out here (e.g. all of ABC7) would skip the filter.
-    headline_list = "\n".join(f"{i}: {h}" for i, h in enumerate(headlines))
+    # Classify every headline and include its source so local-outlet headlines
+    # that omit the city name (e.g. "[Pasadena Now] City Council...") aren't
+    # mistakenly dropped as non-local.
+    headline_list = "\n".join(
+        f"{i}: [{item['source']}] {item['headline']}"
+        for i, item in enumerate(headline_items)
+    )
     prompt = f"""You are classifying news headlines for a local dashboard focused on {column_label}, Southern California.
 
-For each headline below, decide if it is actually relevant to {column_label} specifically. Mark headlines as IRRELEVANT if they are:
+Each headline is prefixed with its feed source in brackets, e.g. [Pasadena Now] or [ABC7]. Use the source as geographic context: a local outlet like Monrovia Now, Pasadena Now, Colorado Blvd, Patch Monrovia, or HeySoCal often covers local city council, police, schools, utilities, and community events without repeating the city name in the headline — treat those local stories as RELEVANT unless they are clearly wire/national/statewide roundups or sports/entertainment.
+
+For each headline below, decide if it is relevant to {column_label}. Mark headlines as IRRELEVANT (false) if they are:
 - National or international news not specific to {column_label}
-- Statewide California news not specific to this area
+- Statewide California news or other-region stories that just happened to appear in a feed (especially from broad outlets like ABC7, Patch roundups, or Google News)
 - Sports or entertainment news
-- Stories about other regions that just happened to appear in a local feed
 
 Respond with ONLY a JSON object mapping the headline index number to true (relevant) or false (irrelevant). Example: {{"0": true, "1": false, "2": true}}
 
@@ -116,7 +153,7 @@ Headlines:
     except (ValueError, json.JSONDecodeError):
         # If parsing fails, assume all relevant
         print(f"  Warning: could not parse relevance flags for {column_label}", file=sys.stderr)
-        return {str(i): True for i in range(len(headlines))}
+        return {str(i): True for i in range(len(headline_items))}
 
 
 def main():
@@ -124,9 +161,9 @@ def main():
         print("Error: ANTHROPIC_API_KEY not set", file=sys.stderr)
         sys.exit(1)
 
-    # Load the existing file as a fallback for columns whose feeds all fail
+    # Load the existing file as a fallback for columns whose feeds or API calls fail
     existing = {}
-    if os.path.exists(SUMMARIES_FILE):
+    if SUMMARIES_FILE.exists():
         try:
             with open(SUMMARIES_FILE) as f:
                 existing = json.load(f)
@@ -156,18 +193,28 @@ def main():
             continue
 
         print("  Classifying relevance...")
-        relevance = {}
         try:
-            relevance = classify_relevance(col_config["label"], [h["headline"] for h in all_headlines])
+            relevance = classify_relevance(col_config["label"], all_headlines)
             irrelevant_count = sum(1 for v in relevance.values() if not v)
             print(f"  Flagged {irrelevant_count}/{len(relevance)} as irrelevant")
+            output["columns"][col_key] = {
+                "headlines": all_headlines,
+                "relevance": relevance,
+            }
         except Exception as e:
             print(f"  Error classifying relevance: {e}", file=sys.stderr)
-
-        output["columns"][col_key] = {
-            "headlines": all_headlines,
-            "relevance": relevance,
-        }
+            previous = existing.get("columns", {}).get(col_key, {})
+            if previous.get("relevance"):
+                print("  Keeping previous flags after API error")
+                output["columns"][col_key] = {
+                    "headlines": previous.get("headlines", []),
+                    "relevance": previous.get("relevance", {}),
+                }
+            else:
+                output["columns"][col_key] = {
+                    "headlines": all_headlines,
+                    "relevance": {},
+                }
 
     with open(SUMMARIES_FILE, "w") as f:
         json.dump(output, f, indent=2)
