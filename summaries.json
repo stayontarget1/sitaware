@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06T22:17:32.358765+00:00",
+  "generated": "2026-12-07T06:05:04.773701+00:00",
   "briefing": "5 PM",
   "columns": {
     "monrovia": {
-      "summary": "- Santa Tour starts Monday with neighborhood schedule and tracker details\n- Community Center closes Dec. 6 after contract awarded for building\n- Monrovia Christmas Tree lit; parade proceeds despite rain\n- Fill the Sleigh toy drive Dec. 19 at Monrovia High",
+      "summary": "- Monrovia Christmas parade happened despite rain; tree now lit\n- Santa Tour starts Monday with neighborhood schedule and tracker\n- Community Center closes Dec. 6 after contract awarded\n- Fill the Sleigh toy drive Dec. 19 at MHS",
       "headlines": [
         {
           "headline": "Choral company presents \"Joy! A Holiday Celebration,\" Dec. 12",
@@ -134,7 +134,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Monrovia Girls Varsity Basketball @ San Gabriel - MaxPreps",
+          "headline": "FSHHS Girls Varsity Basketball @ Monrovia - MaxPreps",
+          "source": "Google News"
+        },
+        {
+          "headline": "Webb High School (Claremont, CA) Basketball - MaxPreps",
           "source": "Google News"
         },
         {
@@ -227,7 +231,7 @@
         }
       ],
       "relevance": {
-        "0": false,
+        "0": true,
         "1": true,
         "2": true,
         "3": true,
@@ -244,7 +248,7 @@
         "14": true,
         "15": true,
         "16": true,
-        "17": false,
+        "17": true,
         "18": true,
         "19": false,
         "20": true,
@@ -265,15 +269,19 @@
         "35": false,
         "36": false,
         "37": false,
-        "38": true,
-        "39": false
+        "38": false,
+        "39": true
       }
     },
     "sgv": {
-      "summary": "- LACoFD expands life-saving prehospital blood program to San Gabriel Valley\n- Heavy rain raises flood risk across Pasadena and San Gabriel Valley\n- Strong thunderstorms expected Tuesday morning in Eastern San Gabriel Mountains\n- San Gabriel Valley mayors urge Metro to address homeless concerns at A Line stations",
+      "summary": "- LACoFD expands life-saving prehospital blood program to San Gabriel Valley\n- San Gabriel Valley mayors urge Metro to address A Line homelessness\n- Strong thunderstorms expected Tuesday morning in Eastern San Gabriel Mountains\n- San Gabriel football aims for second state championship in five years",
       "headlines": [
         {
           "headline": "LACoFD Expands Life-Saving Prehospital Blood Program to San Gabriel Valley - Fire Department - Los Angeles County (.gov)",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "San Gabriel Valley Network: New Year Hike at Cherry Canyon/Descanso - UCLA Alumni",
           "source": "Google News SGV"
         },
         {
@@ -281,19 +289,19 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Heavy Rain Raises Flood Risk Across Pasadena and San Gabriel Valley - ColoradoBoulevard.net",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "San Gabriel Valley mayors urge Metro to address homeless concerns at A Line stations - CBS News",
           "source": "Google News SGV"
         },
         {
-          "headline": "The Best Dim Sum Restaurants in Los Angeles, According to a Local Expert - Eater Los Angeles",
+          "headline": "San Gabriel Valley Habitat for Humanity teams with AEG volunteers to rebuild Altadena homes - Pasadena Star News",
           "source": "Google News SGV"
         },
         {
           "headline": "San Gabriel Valley Dental Society to Install New President at Inaugural Pasadena Gala - Pasadena Now",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "The Best Dim Sum Restaurants in Los Angeles, According to a Local Expert - Eater Los Angeles",
           "source": "Google News SGV"
         },
         {
@@ -314,10 +322,6 @@
         },
         {
           "headline": "San Gabriel Valley mayors urge LA Metro to address homeless concerns on A Line - CBS News",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Rain or Shine, San Gabriel\u2019s Holiday Magic Is On: Indoors! - ColoradoBoulevard.net",
           "source": "Google News SGV"
         },
         {
@@ -345,11 +349,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Veteran character actor Chi McBride dies at 65 - San Gabriel Valley Tribune",
+          "headline": "High school football: Scores from Friday\u2019s regional finals, Saturday\u2019s schedule - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "Holiday season arrives in Claremont - San Gabriel Valley Tribune",
+          "headline": "Veteran character actor Chi McBride dies at 65 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -391,6 +395,10 @@
         {
           "headline": "Pasadena Armenian National Committee Chapter to Mark Armenian Christmas With Reception",
           "source": "Pasadena Now"
+        },
+        {
+          "headline": "Santa\u2019s Annual Jolly Journey Through Monterey Park on Dec. 13",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Santa\u2019s Coming to San Gabriel for Four Nights of Holiday Cheer: Dec. 20\u201323!",
@@ -437,8 +445,24 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "Arroyo Singers to Present Holiday Concert in Arcadia",
-          "source": "Colorado Blvd"
+          "headline": "Surfer dies in suspected shark attack in southeastern Australia",
+          "source": "ABC7"
+        },
+        {
+          "headline": "LAFD firefighter arrested for alleged kidnapping to commit rape, held on $2 million bail, police say",
+          "source": "ABC7"
+        },
+        {
+          "headline": "3.2 magnitude earthquake strikes off Manhattan Beach, USGS says, latest in string of aftershocks",
+          "source": "ABC7"
+        },
+        {
+          "headline": "California children must soon fulfill new rules before riding in a car without a booster seat",
+          "source": "ABC7"
+        },
+        {
+          "headline": "March held for Jacky Liang, chef who died from injuries in New York subway attack: 'We want justice'",
+          "source": "ABC7"
         },
         {
           "headline": "US military says F-16 went down in the Mideast after 'incorrect targeting' by another US aircraft",
@@ -454,10 +478,6 @@
         },
         {
           "headline": "Brooklyn chef Jacky Jie Cai Liang dies after vicious NYC subway platform attack, DA's office says",
-          "source": "ABC7"
-        },
-        {
-          "headline": "March held for Jacky Liang, chef who died from injuries in New York subway attack: 'We want justice'",
           "source": "ABC7"
         },
         {
@@ -503,22 +523,6 @@
         {
           "headline": "Los Angeles staple restaurant chain Roscoe's House of Chicken 'N Waffles announces closure of all restaurant locations",
           "source": "ABC7"
-        },
-        {
-          "headline": "Newly released video shows moment pedestrian was hit and killed by Los Angeles police sergeant in Van Nuys",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Indiana takes playoff spot with 31-21 win over UCLA in Big Ten title game",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Kathryn Krick: LA's social media apostle draws devotion and doubt",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Driver killed, officer briefly hospitalized in 2-car crash involving Whittier police cruiser",
-          "source": "ABC7"
         }
       ],
       "relevance": {
@@ -526,9 +530,9 @@
         "1": true,
         "2": true,
         "3": true,
-        "4": false,
+        "4": true,
         "5": true,
-        "6": true,
+        "6": false,
         "7": true,
         "8": true,
         "9": true,
@@ -540,32 +544,32 @@
         "15": true,
         "16": true,
         "17": false,
-        "18": false,
-        "19": true,
+        "18": true,
+        "19": false,
         "20": false,
         "21": true,
         "22": true,
         "23": true,
         "24": true,
         "25": false,
-        "26": false,
+        "26": true,
         "27": true,
         "28": true,
         "29": true,
         "30": true,
-        "31": false,
-        "32": true,
+        "31": true,
+        "32": false,
         "33": true,
-        "34": false,
+        "34": true,
         "35": true,
-        "36": false,
-        "37": true,
+        "36": true,
+        "37": false,
         "38": true,
         "39": true
       }
     },
     "county": {
-      "summary": "- UCLA, Cal State LA under federal investigation for housing discrimination\n- Ventura County storm kills 2, causes $756M in crop losses\n- Manhattan Beach earthquakes: 3.3 and 2.8 magnitude aftershocks hit South Bay\n- Eight injured after pickup truck crashes into Torrance pizza shop",
+      "summary": "- UCLA, Cal State LA under federal investigation for housing discrimination\n- Roscoe's Chicken and Waffles permanently closes all Southern California locations\n- Ventura County storm kills 2, causes $756M in crop losses\n- Manhattan Beach hit by 3.3 magnitude earthquake, followed by aftershocks",
       "headlines": [
         {
           "headline": "A 30-foot wall of trash looms in the Mojave Desert. Why won\u2019t anyone clean it up?",
@@ -648,6 +652,14 @@
           "source": "LAist"
         },
         {
+          "headline": "Preliminary 3.2-magnitude earthquake reported near Manhattan Beach",
+          "source": "Fox 11 LA"
+        },
+        {
+          "headline": "Roscoe\u2019s Chicken & Waffles suspends all operations after 51 years in Southern California",
+          "source": "Fox 11 LA"
+        },
+        {
           "headline": "MMA fighter gets 8.5 years in prison for $30K Los Angeles EBT skimming",
           "source": "Fox 11 LA"
         },
@@ -669,14 +681,6 @@
         },
         {
           "headline": "Missing man's body recovered 3 days after debris flow slams into Ventura County home",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "Trump announces renaming California national forest after John Wayne",
-          "source": "Fox 11 LA"
-        },
-        {
-          "headline": "Jaime Pressly arrested for DUI in Los Angeles: LAPD",
           "source": "Fox 11 LA"
         },
         {
@@ -728,51 +732,55 @@
           "source": "Fox 11 LA"
         },
         {
-          "headline": "Woman Fatally Struck by Vehicle in Westminster",
+          "headline": "Bass Honored at Leimert Park Event",
           "source": "MyNewsLA"
         },
         {
-          "headline": "`The Hunger Games: Sunrise on the Reaping\u2019 Makes $21.7M to Lead Box Office",
+          "headline": "Magnitude-3.2 Earthquake Rattles South Bay",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Person Fatally Struck by Train in Palm Desert",
+          "headline": "LAFD Member Arrested on Suspicion of Kidnapping to Commit Rape",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Riverside County to See Clear Skies, Mild Week of Weather",
+          "headline": "34th Annual International Tamale Festival Concludes Sunday in Indio",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Strong Winds Expected in LA County on Monday",
+          "headline": "Man Shot Allegedly Attempting to Enter Occupied Vehicle in Hermosa Beach",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Wake Forest to Play Boise State or Texas in Rose Bowl",
+          "headline": "Durazo Sworn-In as LA County Supervisor",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Firefighters Knock Down Blaze at Fourplex in South Los Angeles",
+          "headline": "USC to Play Ole Miss in Las Vegas Bowl on Dec. 31",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Motorist Suffers Major Injuries in Crash on I-5 in Anaheim",
+          "headline": "Overnight 5 Freeway Closures to Begin in Castaic",
           "source": "MyNewsLA"
         },
         {
-          "headline": "LAPD Releases Video of Fatal Collision with Pedestrian on Halloween",
+          "headline": "LAFD Member Placed on Administrative Leave Following Arrest",
           "source": "MyNewsLA"
         },
         {
-          "headline": "Black Labrador Found in Beverly Hills",
+          "headline": "LA Critics Pick `Possible Love\u2019 as Best Film of 2026",
           "source": "MyNewsLA"
         },
         {
-          "headline": "USC Narrowly Misses Out on College Football Playoffs",
+          "headline": "Annual Holiday Lighting Celebration to Take Place Sunday evening in Corona",
           "source": "MyNewsLA"
         },
         {
           "headline": "Strong Winds Expected in LA County on Monday - MyNewsLA.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "LACMA: Worse Than You Thought - Los Angeles Review of Books",
           "source": "Google News LA"
         },
         {
@@ -784,23 +792,19 @@
           "source": "Google News LA"
         },
         {
-          "headline": "A tradition that shines brighter than ever. Altadena\u2019s beloved Christmas Tree Lane brought residents, Los Angeles County Supervisor Kathryn Barger, local leaders and community members together for an evening of holiday cheer and unity. Following the dev - Facebook",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Executive Summary: Food and Nutrition Insecurity Remain High in Los Angeles County - Los Angeles Regional Food Bank",
-          "source": "Google News LA"
-        },
-        {
           "headline": "Los Angeles County District Attorney Nathan J. Hochman announced today that CVS Pharmacy, Inc., which operates approximately 801 retail stores throughout California, has agreed to pay $6 million in civil penalties and implement extensive statewide reform - Instagram",
           "source": "Google News LA"
         },
         {
-          "headline": "LACMA: Worse Than You Thought - Los Angeles Review of Books",
+          "headline": "The Los Angeles County Sheriff\u2019s Department Marina Del Rey Station is asking for the public\u2019s help locating runaway Missing Juvenile, Brooklyn Lee. She is a 15-year-old female White juvenile who was last seen December 2, 2026 on 4100 block of Mt. Vernon Drive in Los Angeles. She has a possible destination of the Oceanside area in San Diego County.  \n \nBrooklyn is 5\u201905\u201d tall, 175lbs., with brown hair and gray eyes. She was last seen wearing a black sip up hoodie, black pants and black shoes.\n\nHer family is concerned for her well-being and is asking for the public's help.\n\nAnyone with information about this incident is encouraged to contact the Los Angeles County Sheriff's Department Marina Del Rey Station Detective Ramirez or the on-duty Watch Commander at (310) 242-6206.\n\nIf you prefer to provide information anonymously, you may call \"Crime Stoppers\" by dialing (800) 222-TIPS (8477), use your smartphone by downloading the \u201cP3 Tips\u201d Mobile APP on Google play or the Apple App Store or by - Facebook",
           "source": "Google News LA"
         },
         {
-          "headline": "Anti-Latino Hate Crimes Hit Record High in LA County Despite Overall Decline - Santa Monica Daily Press",
+          "headline": "Coast Faces Strong Winds Monday and High Surf Through Wednesday - westsidecurrent.com",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Los Angeles County Sheriff Seeks Public\u2019s Help Locating At-Risk Missing Person Gabriela Donjuan, Last Seen in Torrance - Sierra Sun Times",
           "source": "Google News LA"
         },
         {
@@ -808,15 +812,15 @@
           "source": "Google News LA"
         },
         {
-          "headline": "The Los Angeles County Sheriff\u2019s Department Marina Del Rey Station is asking for the public\u2019s help locating runaway Missing Juvenile, Brooklyn Lee. She is a 15-year-old female White juvenile who was last seen December 2, 2026 on 4100 block of Mt. Verno - Facebook",
+          "headline": "Los Angeles County Sheriff\u2019s Department Lakewood Station is asking for the public\u2019s help locating Critical Missing child, Gloria Mayotl Nieto (5 years old) and her biological mother, Camelia Nieto Reyes (47 years old). They were last seen on December 2, 2026 on the 10000 block of Rose Street in the city of Bellflower. \n\nGloria is a female Hispanic, 3\u201900\u201d, 80lbs with brown hair, brown eyes and unknown last clothing . Camelia is a female Hispanic, 5'04\", 120lbs, with black hair and brown eyes and unknown last clothing.\n\nThe family is concerned for their well-being.\n \nAnyone with information about this incident is encouraged to contact Detective Rodriguez (562) 925-0124 Ext. 2509 or the on-duty Lakewood Station Watch Commander at (562) 623-3500.  \n \nIf you prefer to provide information anonymously, you may call \"Crime Stoppers\" by dialing (800) 222-TIPS (8477), use your smartphone by downloading the \u201cP3 Tips\u201d Mobile APP on Google play or the Apple App Store or by using the website http:// - Facebook",
           "source": "Google News LA"
         },
         {
-          "headline": "Crash on 5 Freeway in SGV Leaves One Dead, Sends Three to Hospital - MyNewsLA.com",
+          "headline": "Wishing a happy Hanukkah to everyone celebrating across Los Angeles County. The Festival of Lights is a time to gather with loved ones and celebrate the power of hope and community. We're proud to serve a county enriched by many cultures and faiths. Fro - Instagram",
           "source": "Google News LA"
         },
         {
-          "headline": "Los Angeles County Sheriff\u2019s Department Lakewood Station is asking for the public\u2019s help locating Critical Missing child, Gloria Mayotl Nieto (5 years old) and her biological mother, Camelia Nieto Reyes (47 years old). They were last seen on December 2, 202 - Facebook",
+          "headline": "A tradition that shines brighter than ever.\n\nAltadena\u2019s beloved Christmas Tree Lane brought residents, Los Angeles County Supervisor Kathryn Barger, local leaders and community members together for an evening of holiday cheer and unity.\n\nFollowing the devastation of the Eaton Fire, this cherished tradition serves as a reminder of the strength, resilience and spirit of the Altadena community.\n\nThe Los Angeles County Sheriff\u2019s Department was proud to be part of the celebration, with deputies on the ground and drone technology providing aerial monitoring to help keep everyone safe throughout the evening.\n\nAs Altadena continues to recover and rebuild, we remain committed to standing alongside our community. - Facebook",
           "source": "Google News LA"
         },
         {
@@ -824,31 +828,31 @@
           "source": "Google News LA"
         },
         {
-          "headline": "#LASD is asking for help locating At Risk Missing Person, Gabriela Donjuan #Carson Detectives from the Los Angeles County Sheriff\u2019s Department are seeking assistance in locating At Risk Missing Person, Gabriela Donjuan. Mrs. Donjuan was last seen on D - Facebook",
+          "headline": "Anti-Latino Hate Crimes Hit Record High in LA County Despite Overall Decline - Santa Monica Daily Press",
           "source": "Google News LA"
         },
         {
-          "headline": "Inside LADA - Los Angeles District Attorney's Office (.gov)",
+          "headline": "As Hanukkah begins this evening, the Los Angeles County Sheriff\u2019s Department extends its warmest wishes to our Jewish community and all those celebrating the Festival of Lights.\n\nMay these eight nights bring peace, happiness, and meaningful time with family and loved ones.\n\nFrom our LASD family to yours, Happy Hanukkah! - Facebook",
           "source": "Google News LA"
         },
         {
-          "headline": "As Hanukkah begins this evening, the Los Angeles County Sheriff\u2019s Department extends its warmest wishes to our Jewish community and all those celebrating the Festival of Lights. May these eight nights bring peace, happiness, and meaningful time with fami - Facebook",
+          "headline": "#LASD is asking for help locating At Risk Missing Person, Gabriela Donjuan #Carson  \n\nDetectives from the Los Angeles County Sheriff\u2019s Department are seeking assistance in locating At Risk Missing Person, Gabriela Donjuan. Mrs. Donjuan was last seen on December 5, 2026, on the 1000 block of Carson Street in the City of Torrance.\n \nShe is described as a 43-year-old female Hispanic, 5\u201905\u201d, 150 lbs., brown hair, and brown eyes. She was last seen wearing a teal blue hooded sweatshirt, sweatpants, and no shoes.\n\nMrs. Donjuan suffers from a mental health condition. Her family is concerned about her well-being.\n \nAnyone with information about this incident is encouraged to contact the Los Angeles County Sheriff\u2019s Department Homicide Bureau, Missing Persons Detail at (323)-890-5500.\n \nIf you prefer to provide information anonymously, you may call \"Crime Stoppers\" by dialing (800) 222-TIPS (8477), use your smartphone by downloading the \u201cP3 Tips\u201d Mobile APP on Google play or the Apple App Store  - Facebook",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "#LASD is asking for help locating At Risk Missing Person, Fawad Saeed Jamil #Rosemead\n\nDetectives from the Los Angeles County Sheriff\u2019s Department are seeking assistance in locating At Risk Missing Person, Fawad Saeed Jamil. Mr. Jamil was last seen on December 4, 2026, at 4:00 p.m. on the 2500 block of South New Avenue in the city of Rosemead.\n \nHe is described as 50-year-old male Other, 5\u201911\u201d, 140 lbs., bald, brown eyes, with a full beard. He was last seen wearing blue jeans and grey shoes.\n \nMr. Jamil suffers from a mental and medical condition and requires medication. His family is concerned about his well-being.\n \nAnyone with information about this incident is encouraged to contact the Los Angeles County Sheriff\u2019s Department Homicide Bureau, Missing Persons Detail at (323)-890-5500.\n \nIf you prefer to provide information anonymously, you may call \"Crime Stoppers\" by dialing (800) 222-TIPS (8477), use your smartphone by downloading the \u201cP3 Tips\u201d Mobile APP on Google play or the Appl - Facebook",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "A former Los Angeles County sheriff\u2019s deputy who was part of a task force investigating gangs in the county jail system has been sentenced to more than nine years in state prison for smuggling heroin to inmates with ties to the Mexican Mafia. Michael Meiser pl - Instagram",
+          "source": "Google News LA"
+        },
+        {
+          "headline": "Health Care Drives Los Angeles County Job Growth as Other Industries Shed 11,000 Jobs - Pasadena Now",
           "source": "Google News LA"
         },
         {
           "headline": "Shakeup for California\u2019s brokerage landscape - The Real Deal",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Huntington Park Officials Charged With Embezzlement in Multimillion-Dollar Aquatic Center Corruption Scheme - Los Angeles District Attorney's Office (.gov)",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "#LASD is asking for help locating At Risk Missing Person, Fawad Saeed Jamil #Rosemead Detectives from the Los Angeles County Sheriff\u2019s Department are seeking assistance in locating At Risk Missing Person, Fawad Saeed Jamil. Mr. Jamil was last seen o - Facebook",
-          "source": "Google News LA"
-        },
-        {
-          "headline": "Wishing a happy Hanukkah to everyone celebrating across Los Angeles County. The Festival of Lights is a time to gather with loved ones and celebrate the power of hope and community. We're proud to serve a county enriched by many cultures and faiths. Fro - Instagram",
           "source": "Google News LA"
         }
       ],
