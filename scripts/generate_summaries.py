@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from urllib.request import urlopen, Request
 from urllib.error import URLError
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 MODEL = "claude-haiku-4-5-20251001"
@@ -70,8 +71,8 @@ def fetch_feed(url, timeout=15):
                     headlines.append(title_el.text.strip())
         # Atom without namespace
         if not headlines:
-            for entry in root.findall(".//{http://www.w3.org/2005/Atom}entry"):
-                title_el = entry.find("{http://www.w3.org/2005/Atom}title")
+            for entry in root.findall(".//entry"):
+                title_el = entry.find("title")
                 if title_el is not None and title_el.text:
                     headlines.append(title_el.text.strip())
     except Exception as e:
@@ -79,13 +80,13 @@ def fetch_feed(url, timeout=15):
     return headlines[:20]  # Cap at 20 per feed
 
 
-def call_anthropic(prompt):
+def call_anthropic(prompt, max_tokens=1024):
     """Call the Anthropic API and return the text response."""
     import json as _json
     url = "https://api.anthropic.com/v1/messages"
     body = _json.dumps({
         "model": MODEL,
-        "max_tokens": 1024,
+        "max_tokens": max_tokens,
         "messages": [{"role": "user", "content": prompt}],
     }).encode("utf-8")
     req = Request(url, data=body, method="POST", headers={
@@ -118,7 +119,9 @@ def classify_relevance(column_label, headlines):
     """Classify each headline as relevant or not for the given area."""
     if not headlines:
         return {}
-    headline_list = "\n".join(f"{i}: {h}" for i, h in enumerate(headlines[:40]))
+    # Classify every headline: the page only hides items explicitly marked false,
+    # so any headline left out here (e.g. all of ABC7) would skip the filter.
+    headline_list = "\n".join(f"{i}: {h}" for i, h in enumerate(headlines))
     prompt = f"""You are classifying news headlines for a local dashboard focused on {column_label}, Southern California.
 
 For each headline below, decide if it is actually relevant to {column_label} specifically. Mark headlines as IRRELEVANT if they are:
@@ -131,7 +134,7 @@ Respond with ONLY a JSON object mapping the headline index number to true (relev
 
 Headlines:
 {headline_list}"""
-    text = call_anthropic(prompt)
+    text = call_anthropic(prompt, max_tokens=2048)
     # Extract JSON from response
     try:
         # Find the JSON object in the response
@@ -146,15 +149,7 @@ Headlines:
 
 def get_briefing_label():
     """Return the briefing label based on current Pacific time."""
-    from datetime import timedelta
-    # Approximate Pacific time (UTC-7 for PDT, UTC-8 for PST)
-    # For simplicity, check month for DST
-    utc_now = datetime.now(timezone.utc)
-    month = utc_now.month
-    # PDT: March-November, PST: November-March (approximate)
-    offset = timedelta(hours=-7) if 3 <= month <= 10 else timedelta(hours=-8)
-    pacific = utc_now + offset
-    hour = pacific.hour
+    hour = datetime.now(ZoneInfo("America/Los_Angeles")).hour
     # Two briefings a day: morning and evening. The generous cutoff absorbs
     # GitHub Actions cron delay, which can push the 8 AM run past 10 AM PT.
     if hour < 13:

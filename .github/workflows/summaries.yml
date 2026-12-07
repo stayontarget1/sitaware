@@ -36,11 +36,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
           git add summaries.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
+            # Commit first: git refuses to rebase over uncommitted changes.
             git commit -m "Update AI summaries [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+            git pull --rebase origin main
             git push
           fi
