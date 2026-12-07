@@ -1,4 +1,4 @@
-name: Generate AI Summaries
+name: Update Relevance Flags
 
 on:
   schedule:
@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generate summaries
+      - name: Classify headlines
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/generate_summaries.py
@@ -41,7 +41,7 @@ jobs:
             echo "No changes to commit"
           else
             # Commit first: git refuses to rebase over uncommitted changes.
-            git commit -m "Update AI summaries [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+            git commit -m "Update relevance flags [$(date -u '+%Y-%m-%d %H:%M UTC')]"
             git pull --rebase origin main
             git push
           fi

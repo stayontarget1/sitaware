@@ -49,6 +49,11 @@
   --font-mono: 'JetBrains Mono', 'Consolas', 'SF Mono', monospace;
   --radius: 4px;
   --scanline-color: rgba(0,0,0,0.03);
+  --aqi-moderate: #eab308;
+  --aqi-very-unhealthy: #a855f7;
+  --aqi-hazardous: #fb7185;
+  --divider: rgba(255,255,255,0.04);
+  --divider-faint: rgba(255,255,255,0.025);
 }
 
 /* ── LIGHT MODE ── */
@@ -62,10 +67,11 @@ html.light {
   --text-primary: #1f2937;
   --text-secondary: #4b5563;
   --text-dim: #626d7d;
-  --green: #16a34a;
+  /* Text colors darkened to reach 4.5:1 on the light panels */
+  --green: #15803d;
   --green-dim: #166534;
   --green-glow: rgba(22,163,74,0.12);
-  --amber: #d97706;
+  --amber: #b45309;
   --amber-dim: #92400e;
   --amber-glow: rgba(217,119,6,0.08);
   --red: #dc2626;
@@ -73,12 +79,17 @@ html.light {
   --red-glow: rgba(220,38,38,0.08);
   --blue: #2563eb;
   --blue-dim: #1e40af;
-  --cyan: #0891b2;
+  --cyan: #0e7490;
   --purple: #9333ea;
-  --monrovia: #16a34a;
+  --monrovia: #15803d;
   --sgv: #2563eb;
   --county: #9333ea;
   --scanline-color: rgba(0,0,0,0);
+  --aqi-moderate: #a16207;
+  --aqi-very-unhealthy: #9333ea;
+  --aqi-hazardous: #7f1d1d;
+  --divider: rgba(0,0,0,0.08);
+  --divider-faint: rgba(0,0,0,0.05);
 }
 
 html { font-size: 16px; }
@@ -169,6 +180,21 @@ body::after {
   transition: border-color 0.15s, color 0.15s;
 }
 .theme-toggle:hover { border-color: var(--green); color: var(--green); }
+
+.refresh-btn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-family: var(--font);
+  font-size: .75rem;
+  padding: 3px 10px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  letter-spacing: 0.06em;
+  transition: border-color 0.15s, color 0.15s;
+}
+.refresh-btn:hover:not(:disabled) { border-color: var(--green); color: var(--green); }
+.refresh-btn:disabled { cursor: progress; }
 
 /* ── MAIN GRID ── */
 .main-grid {
@@ -297,13 +323,36 @@ body::after {
   margin-top: 6px;
 }
 
-/* Hidden headline counter */
-.hidden-count {
-  padding: 6px 12px;
+/* Filtered-headline drawer */
+.hidden-drawer {
+  border-top: 1px solid var(--border);
   font-size: .75rem;
   color: var(--text-dim);
+}
+.hidden-drawer > summary {
+  padding: 6px 12px;
   text-align: center;
-  border-top: 1px solid var(--border);
+  cursor: pointer;
+  list-style: none;
+}
+.hidden-drawer > summary::-webkit-details-marker { display: none; }
+.hidden-drawer > summary::after { content: ' \25B8'; }
+.hidden-drawer[open] > summary::after { content: ' \25BE'; }
+.hidden-drawer > summary:hover { color: var(--text-secondary); }
+.hidden-item {
+  display: block;
+  padding: 6px 12px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-top: 1px solid var(--divider);
+  line-height: 1.4;
+}
+.hidden-item:hover { color: var(--text-primary); }
+.hidden-reason {
+  display: block;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 /* ── WEATHER PANEL ── */
@@ -376,11 +425,11 @@ body::after {
 }
 
 .aqi-good { color: var(--green); }
-.aqi-moderate { color: #eab308; }
+.aqi-moderate { color: var(--aqi-moderate); }
 .aqi-usg { color: var(--amber); }
 .aqi-unhealthy { color: var(--red); }
-.aqi-very-unhealthy { color: #a855f7; }
-.aqi-hazardous { color: #7f1d1d; }
+.aqi-very-unhealthy { color: var(--aqi-very-unhealthy); }
+.aqi-hazardous { color: var(--aqi-hazardous); }
 
 .aqi-label {
   font-size: .75rem;
@@ -406,7 +455,7 @@ body::after {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   padding: 4px 0 2px;
-  border-bottom: 1px solid rgba(255,255,255,0.04);
+  border-bottom: 1px solid var(--divider);
   margin-bottom: 2px;
 }
 
@@ -416,7 +465,7 @@ body::after {
   align-items: center;
   padding: 3px 0;
   font-size: .75rem;
-  border-bottom: 1px solid rgba(255,255,255,0.02);
+  border-bottom: 1px solid var(--divider-faint);
 }
 
 .forecast-row:last-child { border-bottom: none; }
@@ -473,7 +522,7 @@ body::after {
   gap: 8px;
   padding: 4px 0;
   font-size: .75rem;
-  border-bottom: 1px solid rgba(255,255,255,0.03);
+  border-bottom: 1px solid var(--divider-faint);
 }
 
 .quake-row:last-child { border-bottom: none; }
@@ -633,6 +682,14 @@ body::after {
 .news-dropdown > summary:focus-visible,
 .station-link:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
 
+/* Keyboard focus for everything else that's clickable */
+.news-card:focus-visible,
+.upcoming-item:focus-visible,
+.hidden-item:focus-visible,
+.hidden-drawer > summary:focus-visible,
+.refresh-btn:focus-visible,
+.theme-toggle:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
 /* YouTube channel links */
 .news-stations {
   display: flex;
@@ -738,8 +795,8 @@ body::after {
     justify-content: center;
   }
 
-  #refresh-btn {
-    padding: 6px 14px !important;
+  .refresh-btn {
+    padding: 6px 14px;
   }
 }
 
@@ -802,8 +859,8 @@ try {
     <span class="clock" id="clock"></span>
     <span id="last-refresh" style="font-size: .75rem;"></span>
     <span class="header-actions">
-      <button id="refresh-btn" title="Refresh all data" style="background:none;border:1px solid var(--border);color:var(--text-secondary);font-family:var(--font);font-size: .75rem;padding:3px 10px;border-radius:var(--radius);cursor:pointer;letter-spacing:0.06em;transition:border-color 0.15s,color 0.15s;" onmouseover="this.style.borderColor='var(--green)';this.style.color='var(--green)';" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text-secondary)';">&#8635; REFRESH</button>
-      <button class="theme-toggle" id="theme-toggle" title="Toggle light/dark mode" onclick="toggleTheme()">&#9790;</button>
+      <button type="button" class="refresh-btn" id="refresh-btn" title="Refresh all data">&#8635; REFRESH</button>
+      <button type="button" class="theme-toggle" id="theme-toggle" title="Toggle light/dark mode" aria-label="Light mode" aria-pressed="false">&#9790;</button>
     </span>
   </div>
 </header>
@@ -895,7 +952,7 @@ try {
       </div>
       <div class="wx-section" id="wx-alerts">
         <div class="wx-section-title">Active Alerts</div>
-        <div class="empty-text" style="color:var(--green-dim); text-align:left; padding:0;">No active alerts</div>
+        <div class="empty-text" style="color:var(--green); text-align:left; padding:0;">No active alerts</div>
       </div>
       <div class="wx-section" id="wx-forecast">
         <div class="wx-section-title">Forecast</div>
@@ -917,19 +974,21 @@ try {
 </section>
 
 <script>
-// Theme toggle (outside IIFE for onclick)
-function toggleTheme() {
-  var html = document.documentElement;
-  var isLight = html.classList.toggle('light');
-  try { localStorage.setItem('sitaware-theme', isLight ? 'light' : 'dark'); } catch (e) {}
+// Theme toggle
+function syncThemeButton() {
   var btn = document.getElementById('theme-toggle');
-  if (btn) btn.innerHTML = isLight ? '&#9728;' : '&#9790;';
+  if (!btn) return;
+  var isLight = document.documentElement.classList.contains('light');
+  btn.innerHTML = isLight ? '&#9728;' : '&#9790;';
+  btn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
 }
-// Set initial icon
-(function() {
-  var btn = document.getElementById('theme-toggle');
-  if (btn) btn.innerHTML = document.documentElement.classList.contains('light') ? '&#9728;' : '&#9790;';
-})();
+function toggleTheme() {
+  var isLight = document.documentElement.classList.toggle('light');
+  try { localStorage.setItem('sitaware-theme', isLight ? 'light' : 'dark'); } catch (e) {}
+  syncThemeButton();
+}
+syncThemeButton();
+document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
 
 (function() {
   'use strict';
@@ -952,20 +1011,25 @@ function toggleTheme() {
   // NWS stations in order of proximity to Monrovia
   const WX_STATIONS = ['KEMT', 'KPOC', 'KBUR'];
 
-  // Filter sports/entertainment noise
+  // Filter sports/entertainment noise. Kept specific where a bare word is also
+  // local news: 'la sparks' (not "downed line sparks fire"), 'oscars' (not people
+  // named Oscar), 'billboard chart' (not billboard zoning), and named racing series
+  // (not street-racing crashes).
   const FILTER_KEYWORDS = [
     'dodger', 'laker', 'clipper', 'charger', 'rams ', "rams'", 'angels ',
-    'galaxy ', 'lafc ', 'sparks ', 'kings ', 'ducks ', 'padres',
+    'galaxy ', 'lafc ', 'la sparks', 'kings ', 'ducks ', 'padres',
     'nfl', 'nba', 'mlb', 'nhl', 'mls', 'wnba', 'ncaa',
     'touchdown', 'home run', 'playoff', 'draft pick', 'free agent',
-    'box office', 'grammy', 'oscar', 'emmy', 'golden globe',
+    'box office', 'grammy', 'oscars ', 'oscar nomin', 'oscar-winn', 'academy awards',
+    'emmy', 'golden globe',
     'celebrity', 'kardashian', 'hollywood gossip', 'red carpet',
     'movie review', 'album review', 'concert review', 'tv ratings',
     'reality tv', 'netflix', 'disney+', 'hulu',
-    'blockbuster', 'sequel', 'premiere', 'billboard',
+    'blockbuster', 'sequel', 'premiere', 'billboard chart', 'billboard hot 100',
     'horoscope', 'astrology', 'crossword', 'sudoku',
     'fantasy football', 'betting odds', 'point spread',
-    'lowrider', 'motorsport', 'mclaren', 'racing', 'nascar'
+    'lowrider', 'motorsport', 'mclaren', 'nascar', 'indycar', 'formula 1',
+    'horse racing', 'auto racing'
   ];
 
   // Keywords must start at a word boundary, so 'nfl' no longer hides "inflation"
@@ -1031,9 +1095,61 @@ function toggleTheme() {
     return d.innerHTML;
   }
 
-  function isFiltered(title) {
+  // Returns the keyword a headline matched, or null.
+  function filterMatch(title) {
     const lower = (title || '').toLowerCase();
-    return FILTER_PATTERNS.some(re => re.test(lower));
+    for (let i = 0; i < FILTER_PATTERNS.length; i++) {
+      if (FILTER_PATTERNS[i].test(lower)) return FILTER_KEYWORDS[i].trim();
+    }
+    return null;
+  }
+
+  // ── DEDUPE ──
+  // The same story often arrives from two feeds in one column. Keep the newest copy
+  // (lists are sorted newest first). Matches on article URL, normalized headline,
+  // or headlines sharing at least 80% of their words.
+  function headlineWords(item) {
+    var t = (item.title || '').toLowerCase();
+    // Google News appends " - Publisher" to every headline.
+    if (/^google news/i.test(item.source || '')) {
+      var cut = t.lastIndexOf(' - ');
+      if (cut > 0) t = t.slice(0, cut);
+    }
+    return t.replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean);
+  }
+
+  function canonicalLink(url) {
+    try {
+      const u = new URL(url);
+      return u.host.replace(/^www\./, '') + u.pathname.replace(/\/$/, '');
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function mostlySameWords(a, b) {
+    if (a.size < 5 || b.size < 5) return false;
+    var shared = 0;
+    a.forEach(function(w) { if (b.has(w)) shared++; });
+    return shared / (a.size + b.size - shared) >= 0.8;
+  }
+
+  function dedupeItems(items) {
+    var kept = [];
+    var seenLinks = {};
+    var seenTitles = {};
+    items.forEach(function(item) {
+      var link = canonicalLink(item.link);
+      var words = headlineWords(item);
+      var titleKey = words.join(' ');
+      if ((link && seenLinks[link]) || (titleKey && seenTitles[titleKey])) return;
+      var wordSet = new Set(words);
+      if (kept.some(function(k) { return mostlySameWords(wordSet, k.words); })) return;
+      if (link) seenLinks[link] = true;
+      if (titleKey) seenTitles[titleKey] = true;
+      kept.push({ item: item, words: wordSet });
+    });
+    return kept.map(function(k) { return k.item; });
   }
 
   // No custom User-Agent: browsers drop it or turn it into a CORS preflight.
@@ -1138,8 +1254,18 @@ function toggleTheme() {
         hour12: true, timeZone: 'America/Los_Angeles'
       }) + ' PT';
   }
-  setInterval(updateClock, 1000);
-  updateClock();
+  // The clock only ticks while the page is visible (saves battery in the background).
+  var clockTimer = null;
+  function startClock() {
+    if (clockTimer) return;
+    updateClock();
+    clockTimer = setInterval(updateClock, 1000);
+  }
+  function stopClock() {
+    clearInterval(clockTimer);
+    clockTimer = null;
+  }
+  startClock();
 
   // ═══════════════════════════════════════════
   // NEWS FEEDS
@@ -1190,46 +1316,64 @@ function toggleTheme() {
     results.forEach(r => { if (r.status === 'fulfilled') allItems.push.apply(allItems, r.value); });
     await summariesReady;
 
-    var filtered = opts.filter ? allItems.filter(function(it) { return !isFiltered(it.title); }) : allItems;
-    filtered.sort(function(a, b) { return timeOf(b.pubDate) - timeOf(a.pubDate); });
+    allItems.sort(function(a, b) { return timeOf(b.pubDate) - timeOf(a.pubDate); });
+    var items = dedupeItems(allItems);
+    var drawerWasOpen = !!container.querySelector('.hidden-drawer[open]');
     container.innerHTML = '';
 
-    var columnKey = opts.columnKey || null;
     var countEl = document.getElementById(countId);
 
-    if (!filtered.length) {
+    if (!items.length) {
       container.innerHTML += '<div class="empty-text">No items loaded</div>';
       if (countEl) countEl.textContent = '';
       return;
     }
 
-    // Apply AI relevance filtering for Monrovia and SGV. Walk the whole list so
-    // hidden items never leave the column short.
-    var relevanceMap = columnKey ? getRelevanceMap(columnKey) : null;
-    var hiddenCount = 0;
+    // Walk newest first until the column is full. Keyword hits and AI "not local"
+    // flags (Monrovia and SGV) are skipped but listed in a drawer, so false
+    // positives are easy to spot.
+    var relevanceMap = opts.columnKey ? getRelevanceMap(opts.columnKey) : null;
+    var hidden = [];
     var rendered = 0;
-    filtered.forEach(function(item) {
-      if (rendered >= NEWS_MAX_ITEMS) return;
-      if (relevanceMap) {
-        var key = (item.title || '').toLowerCase().trim();
-        if (relevanceMap[key] === false) {
-          hiddenCount++;
-          return; // skip irrelevant
-        }
+    for (var i = 0; i < items.length && rendered < NEWS_MAX_ITEMS; i++) {
+      var item = items[i];
+      var keyword = opts.filter ? filterMatch(item.title) : null;
+      if (keyword) {
+        hidden.push({ item: item, reason: 'keyword "' + keyword + '"' });
+        continue;
+      }
+      if (relevanceMap && relevanceMap[(item.title || '').toLowerCase().trim()] === false) {
+        hidden.push({ item: item, reason: 'not local' });
+        continue;
       }
       container.appendChild(renderNewsCard(item, item.source, item.geoClass));
       rendered++;
-    });
-
-    // Show hidden count if any
-    if (hiddenCount > 0) {
-      var note = document.createElement('div');
-      note.className = 'hidden-count';
-      note.textContent = hiddenCount + ' headline' + (hiddenCount > 1 ? 's' : '') + ' filtered (not local)';
-      container.appendChild(note);
     }
 
+    if (!rendered) container.innerHTML += '<div class="empty-text">No items loaded</div>';
+    if (hidden.length) container.appendChild(renderHiddenDrawer(hidden, drawerWasOpen));
     if (countEl) countEl.textContent = rendered + ' items';
+  }
+
+  function renderHiddenDrawer(hidden, open) {
+    var details = document.createElement('details');
+    details.className = 'hidden-drawer';
+    details.open = open;
+    var summary = document.createElement('summary');
+    summary.textContent = hidden.length + ' headline' + (hidden.length > 1 ? 's' : '') + ' filtered';
+    details.appendChild(summary);
+    hidden.forEach(function(h) {
+      var a = document.createElement('a');
+      a.className = 'hidden-item';
+      a.href = safeLink(h.item.link);
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.innerHTML =
+        '<span class="hidden-reason">' + escHtml(h.reason) + ' &middot; ' + escHtml(h.item.source) + '</span>' +
+        escHtml(h.item.title);
+      details.appendChild(a);
+    });
+    return details;
   }
 
   // MONROVIA: MonroviaNow (hyperlocal Blogger) + Google News geo-filtered + Patch + HeySoCal
@@ -1252,14 +1396,14 @@ function toggleTheme() {
     ], { filter: true, columnKey: 'sgv' });
   }
 
-  // LA COUNTY: LAist + Fox 11 + MyNewsLA, filtered
+  // LA COUNTY: LAist + Fox 11 + MyNewsLA + Google News, keyword filter only (no AI flags)
   function loadCounty() {
     return loadFeedColumn('county-feed', 'county-count', [
       { name: 'LAist', url: 'https://laist.com/index.atom', geoClass: 'geo-county' },
       { name: 'Fox 11 LA', url: 'https://www.foxla.com/rss/category/news', geoClass: 'geo-county' },
       { name: 'MyNewsLA', url: 'https://mynewsla.com/feed/', geoClass: 'geo-county' },
       { name: 'Google News LA', url: 'https://news.google.com/rss/search?q=%22Los+Angeles%22+County+-sports+-entertainment+when:3d&hl=en-US&gl=US&ceid=US:en', geoClass: 'geo-county' },
-    ], { filter: true, columnKey: 'county' });
+    ], { filter: true });
   }
 
   // ═══════════════════════════════════════════
@@ -1438,11 +1582,12 @@ function toggleTheme() {
   async function loadAlerts() {
     var section = document.getElementById('wx-alerts');
     try {
-      var data = await fetchJson('https://api.weather.gov/alerts/active?zone=CAZ548');
+      // By point, so county-wide and storm-polygon warnings are included, not just zone CAZ548.
+      var data = await fetchJson('https://api.weather.gov/alerts/active?point=' + MONROVIA_LAT + ',' + MONROVIA_LON);
       var features = data.features || [];
       var html = '<div class="wx-section-title">Active Alerts</div>';
       if (!features.length) {
-        html += '<div class="empty-text" style="color:var(--green-dim); text-align:left; padding:0;">No active alerts</div>';
+        html += '<div class="empty-text" style="color:var(--green); text-align:left; padding:0;">No active alerts</div>';
       } else {
         features.forEach(function(f) {
           var p = f.properties;
@@ -1526,10 +1671,12 @@ function toggleTheme() {
   // ═══════════════════════════════════════════
 
   var refreshing = false;
+  var lastRefreshAt = 0;
 
   async function refreshAll() {
     if (refreshing) return; // the 15-minute timer can fire mid-refresh
     refreshing = true;
+    lastRefreshAt = Date.now();
     var btn = document.getElementById('refresh-btn');
     if (btn) { btn.disabled = true; btn.textContent = '↻ REFRESHING…'; }
     try {
@@ -1552,8 +1699,21 @@ function toggleTheme() {
     await refreshAll();
   }
 
-  // Auto-refresh everything every 15 minutes
-  setInterval(refreshAll, 15 * 60 * 1000);
+  // Auto-refresh every 15 minutes while visible, and right away when the page comes
+  // back to the foreground with older data (e.g. reopening the Home Screen app).
+  var REFRESH_EVERY_MS = 15 * 60 * 1000;
+  function refreshIfStale() {
+    if (!document.hidden && Date.now() - lastRefreshAt >= REFRESH_EVERY_MS) refreshAll();
+  }
+  setInterval(refreshIfStale, 60 * 1000);
+  document.addEventListener('visibilitychange', function() {
+    if (document.hidden) { stopClock(); return; }
+    startClock();
+    refreshIfStale();
+  });
+  window.addEventListener('pageshow', function(e) {
+    if (e.persisted) { startClock(); refreshIfStale(); }
+  });
 
   init();
 
