@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T07:30:18.524764+00:00",
+  "generated": "2026-12-11T13:35:02.124904+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
@@ -84,6 +84,10 @@
           "source": "Monrovia Now"
         },
         {
+          "headline": "Philz Coffee opens in Monrovia, California - Fast Casual",
+          "source": "Google News"
+        },
+        {
           "headline": "Orphaned Monrovia bear cubs return to wild after months of rehab - The Desert Sun",
           "source": "Google News"
         },
@@ -120,15 +124,15 @@
           "source": "Google News"
         },
         {
+          "headline": "Monrovia holiday gift drive helps families in need - CBS News",
+          "source": "Google News"
+        },
+        {
           "headline": "CHP Activates Silver Alert for Missing 78-year-old Woman in Monrovia - MyNewsLA.com",
           "source": "Google News"
         },
         {
           "headline": "Wildfire smoke and heat waves: A more common double whammy for the West Coast - Phys.org",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia holiday gift drive helps families in need - CBS News",
           "source": "Google News"
         },
         {
@@ -157,10 +161,6 @@
         },
         {
           "headline": "Christine Burman Obituary (1952 - 2026) - Marysville, Washington, CA - The Herald (Everett) - Legacy | Obituary",
-          "source": "Google News"
-        },
-        {
-          "headline": "California lawmakers weigh proposal to charge drivers by the mile - CBS News",
           "source": "Google News"
         },
         {
@@ -257,21 +257,21 @@
         "21": true,
         "22": true,
         "23": true,
-        "24": false,
-        "25": true,
+        "24": true,
+        "25": false,
         "26": true,
-        "27": true,
-        "28": false,
-        "29": true,
-        "30": false,
+        "27": false,
+        "28": true,
+        "29": false,
+        "30": true,
         "31": true,
-        "32": true,
+        "32": false,
         "33": true,
-        "34": false,
-        "35": true,
-        "36": false,
-        "37": true,
-        "38": false,
+        "34": true,
+        "35": false,
+        "36": true,
+        "37": false,
+        "38": true,
         "39": false,
         "40": false,
         "41": false,
@@ -343,6 +343,10 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "The dangerous flaw in blaming history for street violence - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "Editorial: The high cost of progressive promises - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
@@ -359,10 +363,6 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "New-look Pasadena Unified board takes office - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "FedEx laying off 688 workers at several California facilities - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
@@ -371,8 +371,20 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "People on the Move in Pasadena \u2014 Tuesday, Dec. 8 - Pasadena Now",
+          "headline": "Pasadena | California, Map, History, & Facts - Britannica",
           "source": "Google News SGV"
+        },
+        {
+          "headline": "The Joy of Giving, 31 Years and Counting",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Cooling Trend Settles In for Weekend Before Temperatures Rebound Next Week",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Dwyane Wade\u2019s Son Zaire Pleads Not Guilty in Pasadena Courtroom in Alleged Domestic Violence Incident",
+          "source": "Pasadena Now"
         },
         {
           "headline": "Pasadena\u2019s ArtCenter Says $700,000 Fletcher Jones Grant Will Fund Three-Year Craft-and-Technology Pilot",
@@ -400,18 +412,6 @@
         },
         {
           "headline": "Two Defendants Charged in Eaton Fire Burglary of Altadena Home Due in Pasadena Court Today",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Five Undecorated Rose Parade Floats Hit the Road From Azusa to Pasadena Thursday Night",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Guest Opinion | Dianne Lewis: Inclusion Is Measured in Outcomes",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Europa Clipper Mission Led by Pasadena\u2019s JPL Photographs Earth on Its Way to Jupiter\u2019s Icy Moon",
           "source": "Pasadena Now"
         },
         {
@@ -463,19 +463,35 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+          "headline": "Fed rate hike will hit those with credit card debt hardest",
           "source": "ABC7"
         },
         {
-          "headline": "Long Beach woman unexpectedly reunites with missing brother after taking wrong turn",
+          "headline": "Trump administration proposes a rule barring some immigrant kids from Head Start preschools",
           "source": "ABC7"
         },
         {
-          "headline": "Cooler weekend ahead for Southern California as temperatures dip",
+          "headline": "Chester, Pennsylvania news: Body found in storage unit at U-Haul facility in 1600-block of Highland Avenue in Delaware County is that of missing girl, sources say",
           "source": "ABC7"
         },
         {
-          "headline": "Gov. Newsom's former chief of staff Dana Williamson sentenced in corruption case",
+          "headline": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Son grabs gun, opens fire during attempted break-in at Hollywood Hills home",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Judge to decide if Luigi Mangione will face separate state murder prosecution",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Punch the monkey dies at age 1, months after melting hearts online",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Senate Majority Leader John Thune signals government shutdown is all but averted",
           "source": "ABC7"
         },
         {
@@ -483,35 +499,31 @@
           "source": "ABC7"
         },
         {
-          "headline": "Arkansas woman found dead a week after going missing",
+          "headline": "Former UFC fighters indicted for alleged scheme of match fixing, bribery and fraudulent wagering",
           "source": "ABC7"
         },
         {
-          "headline": "Child dies after being attacked by dog in San Jacinto, Riverside County authorities say",
+          "headline": "Zaire Wade arrested: NBA star Dwyane Wade\u2019s son charged with attempted murder, animal cruelty",
           "source": "ABC7"
         },
         {
-          "headline": "Anaheim Pokemon card shop burglary caught on video leads to freeway chase",
+          "headline": "How a dark comedy movie played into attempt to get away with murder",
           "source": "ABC7"
         },
         {
-          "headline": "Jacky Liang death: Fundraiser for family of chef killed in NYC subway attack largest GoFundMe this year",
+          "headline": "How much energy and water does a ChatGPT answer use? OpenAI says it depends heavily on the request",
           "source": "ABC7"
         },
         {
-          "headline": "Florida carries out last scheduled execution of year, putting 80-year-old convicted killer to death",
+          "headline": "Disney VoluntEARS stuff thousands of teddy bears for kids in need at Jolly Holiday celebration on Disney Studios lot in Burbank",
           "source": "ABC7"
         },
         {
-          "headline": "Residente de West Hollywood es deportado a su pa\u00eds natal, Brasil, tras pasar meses bajo custodia de ICE",
+          "headline": "Why are Nvidia chips important to the global economy? Experts explain",
           "source": "ABC7"
         },
         {
-          "headline": "Longtime WeHo resident Alex Pereira-Alves deported back to home country of Brazil after months in ICE custody",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Hulu releases trailer for new suspense series 'The Spot' starring Claire Danes and Ewan McGregor",
+          "headline": "Secretary of State Marco Rubio's plans for early 2027 leave door open for presidential run: Sources",
           "source": "ABC7"
         },
         {
@@ -519,51 +531,39 @@
           "source": "ABC7"
         },
         {
-          "headline": "Thomas Markle Sr., Meghan Markle's estranged father, pleads not guilty in Los Angeles to child sexual abuse material charges",
+          "headline": "Nvidia CEO Jensen Huang returning to House for classified hearing",
           "source": "ABC7"
         },
         {
-          "headline": "Fontana swears in 1st new mayor in 16 years",
+          "headline": "Could AI end shoplifting? One Los Angeles 7-Eleven is using it to spot suspected theft",
           "source": "ABC7"
         },
         {
-          "headline": "19-year-old arrested in shooting that killed teen, wounded another in Long Beach",
-          "source": "ABC7"
-        },
-        {
-          "headline": "President Trump made honorary FBI agent as he visits Quantico",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Jacky Liang case: Attorneys clash over subway video",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+          "headline": "3 siblings battle ultra-rare neurological disorder that causes muscle weakness, seizures; with only about 50 known cases worldwide",
           "source": "ABC7"
         }
       ],
       "relevance": {
         "0": true,
         "1": false,
-        "2": false,
-        "3": false,
+        "2": true,
+        "3": true,
         "4": true,
         "5": true,
         "6": false,
         "7": true,
         "8": true,
         "9": false,
-        "10": false,
-        "11": false,
+        "10": true,
+        "11": true,
         "12": false,
         "13": false,
         "14": false,
         "15": false,
-        "16": true,
+        "16": false,
         "17": false,
         "18": false,
-        "19": true,
+        "19": false,
         "20": true,
         "21": true,
         "22": true,
