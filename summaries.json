@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T19:09:32.882480+00:00",
+  "generated": "2026-12-21T03:53:08.801331+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
@@ -112,14 +112,6 @@
           "source": "Google News"
         },
         {
-          "headline": "Caretakers wore bear masks and furs and crawled on all fours to raise two orphaned cubs. Then the disguise nearly fell apart - A-Z Animals",
-          "source": "Google News"
-        },
-        {
-          "headline": "Why Home Depot and Inspire Brands received low chemical safety grades - The Augusta Chronicle",
-          "source": "Google News"
-        },
-        {
           "headline": "Monrovia vs Shadow Hills Boys Basketball - Dec 5, 2026 - Sports Illustrated",
           "source": "Google News"
         },
@@ -128,7 +120,7 @@
           "source": "Google News"
         },
         {
-          "headline": "Monrovia vs Indian Creek Girls Basketball - Dec 11, 2026 - Sports Illustrated",
+          "headline": "Monrovia vs Hoover JV Boys Soccer - Dec 21, 2026 - Sports Illustrated",
           "source": "Google News"
         },
         {
@@ -136,7 +128,23 @@
           "source": "Google News"
         },
         {
+          "headline": "Monrovia vs Rowland Girls Soccer - Dec 28, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
+          "headline": "Monrovia vs Indian Creek Girls Basketball - Dec 11, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
           "headline": "Greenwood vs Monrovia Boys Basketball - Dec 18, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
+          "headline": "Monrovia vs Shelbyville Boys Basketball - Dec 4, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
+          "headline": "Caretakers wore bear masks and furs and crawled on all fours to raise two orphaned cubs. Then the disguise nearly fell apart - A-Z Animals",
           "source": "Google News"
         },
         {
@@ -164,15 +172,19 @@
           "source": "Patch Monrovia"
         },
         {
-          "headline": "How Soon After Christmas Should The Plug Be Pulled On Holiday Lights? Block Talk",
+          "headline": "'Dune: Part 3' Review: Denis Villeneuve Delivers A Thrilling, Haunting Finale",
           "source": "Patch Monrovia"
         },
         {
-          "headline": "These CA Towns Among America's Most Magical Christmas Destinations",
+          "headline": "Virus With Serious Complication Is Spreading Across CA: It\u2019s Not Flu, COVID Or RSV",
           "source": "Patch Monrovia"
         },
         {
-          "headline": "Secret Santa Comes With Too Much Baggage For Many [The Question]",
+          "headline": "Best, Worst Times To Travel In California Over Upcoming Holidays",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Your Advice, Please, On New Year\u2019s Resolutions That Stick: Survey",
           "source": "Patch Monrovia"
         },
         {
@@ -265,25 +277,25 @@
         "25": true,
         "26": true,
         "27": false,
-        "28": false,
+        "28": true,
         "29": false,
         "30": true,
         "31": false,
-        "32": true,
+        "32": false,
         "33": false,
         "34": false,
         "35": false,
-        "36": false,
+        "36": true,
         "37": false,
         "38": false,
-        "39": true,
+        "39": false,
         "40": false,
-        "41": false,
+        "41": true,
         "42": false,
         "43": false,
-        "44": true,
-        "45": true,
-        "46": true,
+        "44": false,
+        "45": false,
+        "46": false,
         "47": true,
         "48": true,
         "49": true,
@@ -294,7 +306,10 @@
         "54": true,
         "55": true,
         "56": true,
-        "57": true
+        "57": true,
+        "58": true,
+        "59": true,
+        "60": true
       }
     },
     "sgv": {
@@ -305,6 +320,10 @@
         },
         {
           "headline": "San Gabriel Valley Varsity All-Area football team for 2026 - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Wind advisory for San Gabriel Valley for Monday and Tuesday \u2013 gusts to hit 35 mph - Whittier Daily News",
           "source": "Google News SGV"
         },
         {
@@ -328,15 +347,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "After NY chef fatally beaten, San Gabriel Valley Asian Americans call for justice, compassion - Whittier Daily News",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Best of 2026: Cheap eats at 5 San Gabriel Valley restaurants - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "San Gabriel Mountains placed under a wind advisory Monday and Tuesday \u2013 gusts may reach 55 mph - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "After NY chef fatally beaten, San Gabriel Valley Asian Americans call for justice, compassion - Whittier Daily News",
           "source": "Google News SGV"
         },
         {
@@ -420,6 +435,26 @@
           "source": "Pasadena Now"
         },
         {
+          "headline": "South Pasadena Library to Launch Two Monthly Book Clubs",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "What To Know About Pasadena City Services During the Holidays",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "South Pasadena Announces Holiday Hours for City Facilities",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "\u2018ICE Out of Our Skies\u2019 Rally Set for Hollywood Burbank Airport on Monday, Dec. 21",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Movie Review | Behemoth",
+          "source": "Colorado Blvd"
+        },
+        {
           "headline": "Thoughts for Pennies: \u201cHoliday Wishes\u201d",
           "source": "Colorado Blvd"
         },
@@ -448,24 +483,48 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "PUSD Proposes 2% Raises for Teachers in Latest Bargaining Session",
-          "source": "Colorado Blvd"
+          "headline": "NYPD video captures daring rescue of 6-year-old girl from frigid Harlem River",
+          "source": "ABC7"
         },
         {
-          "headline": "South Pasadena Swears In Omari Ferguson as Its First Black Mayor",
-          "source": "Colorado Blvd"
+          "headline": "'Avengers: Doomsday' breaks box office records",
+          "source": "ABC7"
         },
         {
-          "headline": "South Pasadena Police Arrest Man After Finding Loaded Gun, Narcotics in Vehicle",
-          "source": "Colorado Blvd"
+          "headline": "Wrong-way driver suspected of DUI in head-on crash with Santa Ana police officer",
+          "source": "ABC7"
         },
         {
-          "headline": "What To Do This Weekend: December 18-20, 2026",
-          "source": "Colorado Blvd"
+          "headline": "SoCal to see wind, cold, coastal flooding risk for Christmas week",
+          "source": "ABC7"
         },
         {
-          "headline": "Matt Johnson and the New Jet Set Bring Holiday Jazz to Sierra Madre",
-          "source": "Colorado Blvd"
+          "headline": "Motorcyclist struck and killed by Metro Blue Line train in downtown LA",
+          "source": "ABC7"
+        },
+        {
+          "headline": "7 people injured in mass casualty incident at Angeles National Forest, fire department says",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "source": "ABC7"
+        },
+        {
+          "headline": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Details emerge after ICE activity prompts lockdown at South LA's Santee High School",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Deputies wrangle wayward pig in Bellflower; owner sought",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+          "source": "ABC7"
         },
         {
           "headline": "Red tape prevents Altadena family from moving into rebuilt home nearly 2 years after Eaton Fire",
@@ -477,14 +536,6 @@
         },
         {
           "headline": "LAX braces for busiest day of holiday travel rush on Sunday",
-          "source": "ABC7"
-        },
-        {
-          "headline": "SoCal to see one more day of sunshine before major cooldown, rain chances move in",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
           "source": "ABC7"
         },
         {
@@ -510,50 +561,14 @@
         {
           "headline": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
           "source": "ABC7"
-        },
-        {
-          "headline": "Eric Peppers, Atlanta, GA murder suspect, detained after Grady hospital escape",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Dodgers, other MLB teams can no longer wear special Pride Night uniforms, commissioner's memo says",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Driver dies after falling onto 60 Freeway following fiery crash in Jurupa Valley",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Venice home of former Britney Spears manager burglarized, car stolen from garage",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Orange County: Newport Beach police officer accused of using license plate readers to track ex-wife, daughter amid divorce",
-          "source": "ABC7"
-        },
-        {
-          "headline": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Rising costs threaten holiday tamale tradition for Los Angeles families",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "source": "ABC7"
-        },
-        {
-          "headline": "LAPD warns holiday shoppers about counterfeit luxury goods",
-          "source": "ABC7"
         }
       ],
       "relevance": {
         "0": true,
         "1": false,
-        "2": false,
-        "3": true,
-        "4": false,
+        "2": true,
+        "3": false,
+        "4": true,
         "5": true,
         "6": true,
         "7": true,
@@ -563,9 +578,9 @@
         "11": false,
         "12": false,
         "13": false,
-        "14": true,
+        "14": false,
         "15": false,
-        "16": true,
+        "16": false,
         "17": false,
         "18": true,
         "19": false,
@@ -574,35 +589,35 @@
         "22": false,
         "23": true,
         "24": true,
-        "25": false,
+        "25": true,
         "26": true,
         "27": false,
         "28": true,
-        "29": true,
+        "29": false,
         "30": true,
         "31": true,
         "32": true,
-        "33": true,
+        "33": false,
         "34": false,
-        "35": true,
+        "35": false,
         "36": true,
         "37": true,
         "38": true,
         "39": true,
         "40": true,
         "41": true,
-        "42": true,
+        "42": false,
         "43": false,
         "44": false,
-        "45": false,
+        "45": true,
         "46": false,
-        "47": false,
+        "47": true,
         "48": false,
         "49": false,
         "50": false,
         "51": false,
         "52": false,
-        "53": false,
+        "53": true,
         "54": false,
         "55": false,
         "56": false,
