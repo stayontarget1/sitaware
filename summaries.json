@@ -1,8 +1,16 @@
 {
-  "generated": "2026-12-23T20:29:45.686164+00:00",
+  "generated": "2026-12-24T04:48:57.641826+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
+        {
+          "headline": "Monrovia Police: Pipe victim cited for vandalism; Worksite fight ends in arrests; Purse gone from shopping cart; Probationer found with concealed blades; Etc.",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Lunch at LeRoy\u2019s",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Troop 934 brings 100 filled stockings to Foothill Unity luncheon",
           "source": "Monrovia Now"
@@ -76,19 +84,11 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "No street sweeping Dec. 21\u2013Jan. 3; Friday trash pickup moves to Saturday",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Starlight Cinemas opens today on Myrtle Avenue",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Pasadena Restaurant Report: Philz Coffee Opens Monrovia Cafe on Huntington Drive - Pasadena Now",
           "source": "Google News"
         },
         {
-          "headline": "Monrovia Receives $25,000 Grant For Bicycle And Pedestrian Safety - Patch",
+          "headline": "Monrovia To Host Free 'Noon Year's Eve' Celebration Dec. 31 - Patch",
           "source": "Google News"
         },
         {
@@ -96,19 +96,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Home Depot gets D+, Inspire Brands an F in chemicals report - The Augusta Chronicle",
-          "source": "Google News"
-        },
-        {
           "headline": "Monrovia vs Montebello Football - Sep 3, 2027 - Sports Illustrated",
           "source": "Google News"
         },
         {
-          "headline": "Lawmakers eye new EV taxes to fund Maryland bridges, roads, highways - WBFF",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia To Host Free 'Noon Year's Eve' Celebration Dec. 31 - Patch",
+          "headline": "Proposed federal fee could add up to $130 a year for EV owners - fox56.com",
           "source": "Google News"
         },
         {
@@ -132,15 +124,23 @@
           "source": "Google News"
         },
         {
-          "headline": "Victor Valley vs Monrovia Boys Basketball - Dec 19, 2026 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
           "headline": "Glendale vs Monrovia Boys Golf - Apr 15, 2027 - Sports Illustrated",
           "source": "Google News"
         },
         {
+          "headline": "Victor Valley vs Monrovia Boys Basketball - Dec 19, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
           "headline": "Deborah Harkins Obituary (04/11/1951 - 12/20/2026) - Rocky River, OH - Cleveland.com",
+          "source": "Google News"
+        },
+        {
+          "headline": "Auction of Abbe Lane Jewelry Raises $2.8m - IDEX Online",
+          "source": "Google News"
+        },
+        {
+          "headline": "Frozen Trader Joe's food sold in WA flagged for health risks. What to know - NewsBreak: Local News & Alerts",
           "source": "Google News"
         },
         {
@@ -154,6 +154,10 @@
         {
           "headline": "Is Trader Joe's open on Christmas Day 2026? Store hours for the holiday season and more to know - primetimer.com",
           "source": "Google News"
+        },
+        {
+          "headline": "Mayor Found Guilty | Quake Swarm | Christmas Atmospheric River | Dangerous Lead Levels In 7 Schools: Patch PM",
+          "source": "Patch Monrovia"
         },
         {
           "headline": "Clint Eastwood's 13 Best Movies, From Western Icon To Oscar-Winning Director",
@@ -173,10 +177,6 @@
         },
         {
           "headline": "Holiday Travel Could Be A Nightmare On These CA Highways: Here's When To Hit The Road",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "10 New CA Laws That Will Change Your Life In 2027",
           "source": "Patch Monrovia"
         },
         {
@@ -266,9 +266,9 @@
         "22": false,
         "23": false,
         "24": false,
-        "25": false,
-        "26": true,
-        "27": true,
+        "25": true,
+        "26": false,
+        "27": false,
         "28": false,
         "29": false,
         "30": false,
@@ -279,11 +279,11 @@
         "35": true,
         "36": true,
         "37": false,
-        "38": false,
-        "39": true,
-        "40": false,
-        "41": true,
-        "42": false,
+        "38": true,
+        "39": false,
+        "40": true,
+        "41": false,
+        "42": true,
         "43": false,
         "44": false,
         "45": true,
@@ -329,19 +329,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Valley Girls Athlete of the Week: Sofia Powell, Bishop Amat - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "San Gabriel Valley Girls Athlete of the Week: Sofia Powell, Bishop Amat - Whittier Daily News",
+          "headline": "San Gabriel Valley Boys Athlete of the Week: Owen Eteuati-Edwards, Arcadia - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
           "headline": "Sparks fly as robbery suspect leads police pursuit through LA County - CBS News",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "San Gabriel Valley Boys Athlete of the Week: Owen Eteuati Edwards, Arcadia - Whittier Daily News",
           "source": "Google News SGV"
         },
         {
@@ -353,11 +345,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Lakers rally past Nuggets without Luka Doncic - San Gabriel Valley Tribune",
+          "headline": "New Year\u2019s Eve: How Southern California casinos are ringing in 2027 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "New Year\u2019s Eve: How Southern California casinos are ringing in 2027 - San Gabriel Valley Tribune",
+          "headline": "Lakers rally past Nuggets without Luka Doncic - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -385,7 +377,27 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Pasadena Settles Eaton Fire Claims Against Edison for More Than $25 Million",
+          "headline": "Should college students earn federal money for nonpartisan election work? Some California lawmakers think so - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Man accused of killing 3 relatives in Baldwin Park was previously kicked out over drug use - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Pasadena Unified Settles Eaton Fire Claims Against Edison for $132.8 Million",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "New Law to Protect Abortion, Gender-Affirming Care in SoCal, Across State",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena Unified, Rose Bowl and Altadena Library Among 15 Entities Settling Eaton Fire Claims With Edison for $285 Million",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Edison Settles With City of Pasadena for More Than $25 Million",
           "source": "Pasadena Now"
         },
         {
@@ -413,16 +425,16 @@
           "source": "Pasadena Now"
         },
         {
-          "headline": "County Budget Raises Altadena Golf Course Improvement Money to $4.1 Million, Course Remains Closed",
-          "source": "Pasadena Now"
+          "headline": "California Fines 30 Mortgage Companies $15.75 Million Over Fire Survivor Payouts",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "County Program Sets Three January Help Sessions in Altadena Before Jan. 15 Fire Housing Grant Deadline",
-          "source": "Pasadena Now"
+          "headline": "South Pasadena Police Arrest Gardena Man After Alleged Pursuit Ends in Los Angeles Crash",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Sunny Christmas Ahead as Temperatures Rise Before Rain Returns Monday",
-          "source": "Pasadena Now"
+          "headline": "Pasadena Unified Reaches $132.8 Million Eaton Fire Settlement",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Sierra Madre Settles Eaton Fire Claims for $47.6 Million",
@@ -461,16 +473,60 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "Enchant Christmas Fills Santa Anita Park Through Jan 2, 2027",
-          "source": "Colorado Blvd"
+          "headline": "'Selling the City' star injured in NYC powder attack says she was 'completely terrified'",
+          "source": "ABC7"
         },
         {
-          "headline": "For Jacky: Every Person Deserves to Make It Home",
-          "source": "Colorado Blvd"
+          "headline": "Woman detained by ICE in dramatic Seattle jet bridge arrest reunited with family just in time for Christmas",
+          "source": "ABC7"
         },
         {
-          "headline": "Proposed Pasadena Shuttle Would Serve Switzer Falls, Red Box and Mt. Wilson",
-          "source": "Colorado Blvd"
+          "headline": "Travelers could save time and money by taking Metro to LAX this holiday season",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Judge pauses administration's efforts to deport Somali refugees",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Sunset Beach dodges major flooding as residents brace for potentially record-breaking king tides",
+          "source": "ABC7"
+        },
+        {
+          "headline": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Texas news: 3 killed in Laredo warehouse construction collapse, authorities say",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Utah woman traveling home for Christmas fatally shot by Oregon police officer",
+          "source": "ABC7"
+        },
+        {
+          "headline": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+          "source": "ABC7"
+        },
+        {
+          "headline": "How to watch the last supermoon of the year",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Undeterred travelers get out of vehicles and walk to LAX terminals amid traffic jam near airport",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Ontario officer shoots, kills driver after traffic stop leads to physical fight, police say",
+          "source": "ABC7"
+        },
+        {
+          "headline": "LA speed cameras issue nearly 10,000 notices a day; warning period for drivers ends day after Christmas",
+          "source": "ABC7"
         },
         {
           "headline": "Father, son scare off group of masked intruders during Woodland Hills break-in",
@@ -495,62 +551,6 @@
         {
           "headline": "District Attorney Nathan Hochman issues warning to burglars amid wave of break-ins, urges residents to remain vigilant",
           "source": "ABC7"
-        },
-        {
-          "headline": "Former reality TV star Brandon 'Bam' Margera arrested on DUI charge in Ocala, Florida",
-          "source": "ABC7"
-        },
-        {
-          "headline": "1929 home donated to Eaton Fire victims moved from Santa Monica to Altadena",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Gov. Newsom says LA wildfires changed his approach to Trump",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Caught on video: Smash-and-grab burglars break into Woodland Hills trading card shop",
-          "source": "ABC7"
-        },
-        {
-          "headline": "10-year-old boy bursts into tears after learning foster parents will adopt him",
-          "source": "ABC7"
-        },
-        {
-          "headline": "New York City news: Pregnant reality TV star Jade Chan, now blind in 1 eye, among victims in powder attacks; Davina Baldwin arrested",
-          "source": "ABC7"
-        },
-        {
-          "headline": "NORAD continues decades-long tradition of tracking Santa's trip around the world",
-          "source": "ABC7"
-        },
-        {
-          "headline": "FTC sues Roblox, alleging it misled parents on child safety",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Trump says planned purchase of government-owned Red Cross HQ would eventually be 'donation' back to the government",
-          "source": "ABC7"
-        },
-        {
-          "headline": "LA speed cameras issue nearly 10,000 notices a day; warning period for drivers ends day after Christmas",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Human remains discovered at San Diego beaches on back-to-back days: Police",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Isla Walsh missing: Vanessa Monteiro, mom of 3-year-old not seen in nearly a year, faces charges in girl's suspected death: DA",
-          "source": "ABC7"
-        },
-        {
-          "headline": "What's open, closed on Christmas Day 2026? What to know about pharmacies, grocery stores and more",
-          "source": "ABC7"
-        },
-        {
-          "headline": "6 people arrested in fatal shooting of 2 American women at Panama farm: Police",
-          "source": "ABC7"
         }
       ],
       "relevance": {
@@ -562,28 +562,28 @@
         "5": true,
         "6": false,
         "7": false,
-        "8": false,
-        "9": false,
-        "10": true,
-        "11": true,
-        "12": false,
+        "8": true,
+        "9": true,
+        "10": false,
+        "11": false,
+        "12": true,
         "13": false,
-        "14": true,
-        "15": false,
+        "14": false,
+        "15": true,
         "16": false,
-        "17": true,
+        "17": false,
         "18": false,
-        "19": false,
+        "19": true,
         "20": true,
-        "21": true,
+        "21": false,
         "22": true,
         "23": true,
-        "24": false,
+        "24": true,
         "25": true,
         "26": true,
-        "27": true,
+        "27": false,
         "28": true,
-        "29": false,
+        "29": true,
         "30": true,
         "31": true,
         "32": true,
@@ -594,28 +594,28 @@
         "37": true,
         "38": true,
         "39": true,
-        "40": false,
+        "40": true,
         "41": true,
         "42": false,
         "43": false,
         "44": false,
         "45": false,
-        "46": true,
+        "46": false,
         "47": false,
         "48": false,
-        "49": true,
+        "49": false,
         "50": false,
         "51": false,
         "52": false,
         "53": false,
-        "54": false,
-        "55": false,
+        "54": true,
+        "55": true,
         "56": false,
-        "57": true,
+        "57": false,
         "58": false,
         "59": false,
-        "60": false,
-        "61": false
+        "60": true,
+        "61": true
       }
     }
   }
