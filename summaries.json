@@ -1,8 +1,12 @@
 {
-  "generated": "2026-12-27T04:12:33.607013+00:00",
+  "generated": "2026-12-27T19:30:18.200524+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
+        {
+          "headline": "Suspect surrenders after barricade on North Canyon",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Coming Up in Monrovia",
           "source": "Monrovia Now"
@@ -80,10 +84,6 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "Christmas tree collection, light recycling",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Monrovia Announces Winners Of 2026 Holiday Decorating Contests - Patch",
           "source": "Google News"
         },
@@ -96,11 +96,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Clint Eastwood dies at home in Carmel, California, at 96 - KABB",
+          "headline": "Clint Eastwood dies at home in Carmel, California, at 96 - NBC Montana",
           "source": "Google News"
         },
         {
-          "headline": "Monrovia vs Montebello Football - Sep 3, 2027 - Sports Illustrated",
+          "headline": "Nogales vs Monrovia Football - Aug 20, 2027 - Sports Illustrated",
           "source": "Google News"
         },
         {
@@ -108,27 +108,11 @@
           "source": "Google News"
         },
         {
-          "headline": "Police play Santa after busting alleged porch pirates - WJAC",
-          "source": "Google News"
-        },
-        {
           "headline": "Monrovia vs Shadow Hills Boys Basketball - Dec 5, 2026 - Sports Illustrated",
           "source": "Google News"
         },
         {
-          "headline": "Proposed federal fee could add up to $130 a year for EV owners - fox56.com",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia vs Hoover JV Boys Soccer - Dec 21, 2026 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
           "headline": "Monrovia vs Flintridge Sacred Heart Academy Girls Soccer - Jan 18, 2027 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia vs Indian Creek Girls Basketball - Dec 11, 2026 - Sports Illustrated",
           "source": "Google News"
         },
         {
@@ -148,15 +132,15 @@
           "source": "Google News"
         },
         {
+          "headline": "House fire on Almond Avenue in Monrovia, Monrovia CA - NewsBreak: Local News & Alerts",
+          "source": "Google News"
+        },
+        {
           "headline": "15 Bizarre, Bonkers And Barely Believable California Stories From 2026",
           "source": "Patch Monrovia"
         },
         {
           "headline": "Stunning Reader Images From 2026: California In Photos",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "These Stars Earned Their Place On The Hollywood Walk of Fame In 2026",
           "source": "Patch Monrovia"
         },
         {
@@ -168,7 +152,7 @@
           "source": "Patch Monrovia"
         },
         {
-          "headline": "Breaking Up With A Friend Without Breaking Their Heart [The Question]",
+          "headline": "More Lettuce Recalled \u2014 For Listeria This Time: Recall Roundup",
           "source": "Patch Monrovia"
         },
         {
@@ -177,6 +161,10 @@
         },
         {
           "headline": "Monrovia Announces Winners Of 2026 Holiday Decorating Contests",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "2026 Was Stranger Than Fiction: Weird News & Oddities",
           "source": "Patch Monrovia"
         },
         {
@@ -267,19 +255,19 @@
         "27": false,
         "28": false,
         "29": false,
-        "30": false,
-        "31": false,
-        "32": false,
+        "30": true,
+        "31": true,
+        "32": true,
         "33": false,
-        "34": true,
-        "35": true,
+        "34": false,
+        "35": false,
         "36": false,
         "37": false,
         "38": false,
-        "39": false,
+        "39": true,
         "40": false,
-        "41": false,
-        "42": false,
+        "41": true,
+        "42": true,
         "43": true,
         "44": true,
         "45": true,
@@ -291,10 +279,7 @@
         "51": true,
         "52": true,
         "53": true,
-        "54": true,
-        "55": true,
-        "56": true,
-        "57": true
+        "54": true
       }
     },
     "sgv": {
@@ -324,11 +309,15 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Valley Girls Athlete of the Week: Sofia Powell, Bishop Amat - Howl.link",
+          "headline": "San Gabriel Mission procession draws followers and reflection amid candlelight - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Mission procession draws followers and reflection amid candlelight - San Gabriel Valley Tribune",
+          "headline": "San Gabriel Valley Boys Athlete of the Week: Owen Eteuati-Edwards, Arcadia - Pasadena Star News",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Pasadena seeks more volunteers for January homeless count - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -344,15 +333,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Jogger, walker are shot with paintballs along Rose Bowl Loop in Pasadena - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "Lakers rally past Nuggets without Luka Doncic - San Gabriel Valley Tribune",
+          "headline": "Planning for those who cannot plan for themselves - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -372,12 +357,40 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Should college students earn federal money for nonpartisan election work? Some California lawmakers think so - San Gabriel Valley Tribune",
+          "headline": "How many of these roadway secrets do you know? - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "How many of these roadway secrets do you know? - San Gabriel Valley Tribune",
+          "headline": "Private autism schools are life-changing for some. When problems arise, parents have few options - San Gabriel Valley Tribune",
           "source": "Google News SGV"
+        },
+        {
+          "headline": "Los Angeles Woman Shot in Hand Near Major Pasadena Intersection",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Two-Alarm Apartment Fire Injures Three, Displaces Five",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Parson\u2019s Nose Theater Says Anonymous Supporter Offered $25,000 Challenge Grant for New Donors",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Fillmore Street Closed Near Huntington Hospital Through January 2028",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "New Forecast Points to Prolonged Rain for Pasadena\u2019s New Year\u2019s Holiday",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Marching Band From Mexico to Perform Today at El Portal Restaurant Ahead of Rose Parade",
+          "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena To Conduct 38th Kwanzaa Celebration Monday",
+          "source": "Pasadena Now"
         },
         {
           "headline": "Paintballs Strike Two Outside Rose Bowl",
@@ -392,32 +405,12 @@
           "source": "Pasadena Now"
         },
         {
-          "headline": "Guest Opinion: Rick Cole: A Homeless Audit Is Needed. Action Can\u2019t Wait.",
-          "source": "Pasadena Now"
+          "headline": "ACC Champion Wake Forest to Face Texas in Rose Bowl",
+          "source": "Colorado Blvd"
         },
         {
-          "headline": "Weekday Daytime Vehicle Closures Set for Lower Pasadena Glen Road During Water Main, Hydrant Work",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "City to Accept Christmas Trees for Recycling at Two Parks Starting Dec. 28",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Guest Essay | William Paparian: Christmas Is Not Finished in Pasadena on December 26",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Caltech Astronomy Center in Pasadena Marks 40 Years as It Helps Run NASA\u2019s Roman Telescope",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "\u2018So Many Families Still Aren\u2019t Home,\u2019 Barger Says Ahead of Eaton Fire Anniversary Gathering in Pasadena",
-          "source": "Pasadena Now"
-        },
-        {
-          "headline": "Last Week in Review: Top Pasadena Stories of The Week",
-          "source": "Pasadena Now"
+          "headline": "Thoughts for Pennies: \u201cNew Year\u2019s Hope\u201d",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Movie Review | The Further Mis-Adventures of Cliff Booth",
@@ -460,15 +453,63 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "California Fines 30 Mortgage Companies $15.75 Million Over Fire Survivor Payouts",
-          "source": "Colorado Blvd"
+          "headline": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+          "source": "ABC7"
         },
         {
-          "headline": "South Pasadena Police Arrest Gardena Man After Alleged Pursuit Ends in Los Angeles Crash",
-          "source": "Colorado Blvd"
+          "headline": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+          "source": "ABC7"
+        },
+        {
+          "headline": "At least 1 dead in crash that shut down northbound 101 Freeway in Thousand Oaks",
+          "source": "ABC7"
+        },
+        {
+          "headline": "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba",
+          "source": "ABC7"
+        },
+        {
+          "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled",
+          "source": "ABC7"
+        },
+        {
+          "headline": "International Space Station crew members embark on spacewalk to replace pump module, NASA says",
+          "source": "ABC7"
+        },
+        {
+          "headline": "American Dream Mall shooting: Gunfire near JD Sports in East Rutherford, New Jersey leads to evacuation, police say shooter not in custody",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Hollywood Sign tourists overwhelm neighborhood, prompting safety concerns from residents",
+          "source": "ABC7"
         },
         {
           "headline": "Our Lady of Fatima Catholic Church priest arrested, accused of arranging to meet with a minor for sexual purposes",
+          "source": "ABC7"
+        },
+        {
+          "headline": "2 pedestrians killed, 1 hurt in South LA hit-and-run crash; 1 person later taken into custody",
+          "source": "ABC7"
+        },
+        {
+          "headline": "'There is video evidence' of fatal police shooting of Katie Timmerman in Oregon, police chief says",
+          "source": "ABC7"
+        },
+        {
+          "headline": "SoCal to see sunny weekend before series of storms brings days of rain through New Year's",
+          "source": "ABC7"
+        },
+        {
+          "headline": "PCH remains closed near LA-Ventura county line as falling rocks prevent landslide cleanup",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Driver sought after 3 pedestrians struck, seriously injured in Westlake hit-and-run",
+          "source": "ABC7"
+        },
+        {
+          "headline": "LA speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers",
           "source": "ABC7"
         },
         {
@@ -480,19 +521,7 @@
           "source": "ABC7"
         },
         {
-          "headline": "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Driver sought after 3 pedestrians struck, seriously injured in Westlake hit-and-run",
-          "source": "ABC7"
-        },
-        {
           "headline": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
-          "source": "ABC7"
-        },
-        {
-          "headline": "PCH remains closed near LA-Ventura county line as falling rocks prevent landslide cleanup",
           "source": "ABC7"
         },
         {
@@ -500,51 +529,7 @@
           "source": "ABC7"
         },
         {
-          "headline": "SoCal to see sunny weekend before series of storms brings days of rain through New Year's",
-          "source": "ABC7"
-        },
-        {
           "headline": "LeBron and Bronny James make NBA history as father and son face off for first time",
-          "source": "ABC7"
-        },
-        {
-          "headline": "LA speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Executive working at FIFA World Cup says hotel won't pay for losing $100,000 in jewelry",
-          "source": "ABC7"
-        },
-        {
-          "headline": "75-year-old man arrested, charged with murder of Colorado teen over 56 years ago",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Ebola death toll tops 7,000 in Congo outbreak",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Laugh Factory spreads holiday cheer with free food and comedy at annual Christmas Day feast",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Landslide forces emergency full closure of PCH in Malibu near LA-Ventura county line, Caltrans says",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Christmas Eve fire spreads to hundreds of tires, threatening homes in San Bernardino",
-          "source": "ABC7"
-        },
-        {
-          "headline": "LA Hope Dealer's downtown Los Angeles art gallery burglarized just days before Christmas",
-          "source": "ABC7"
-        },
-        {
-          "headline": "New app warns Los Angeles drivers of approaching speed cameras as fines set to begin",
           "source": "ABC7"
         }
       ],
@@ -556,12 +541,12 @@
         "4": true,
         "5": true,
         "6": true,
-        "7": true,
+        "7": false,
         "8": true,
-        "9": true,
+        "9": false,
         "10": true,
         "11": true,
-        "12": false,
+        "12": true,
         "13": false,
         "14": false,
         "15": false,
@@ -580,17 +565,17 @@
         "28": true,
         "29": true,
         "30": false,
-        "31": true,
+        "31": false,
         "32": false,
         "33": true,
-        "34": true,
+        "34": false,
         "35": true,
         "36": true,
         "37": true,
         "38": false,
         "39": true,
         "40": false,
-        "41": false,
+        "41": true,
         "42": false,
         "43": false,
         "44": false,
@@ -599,7 +584,7 @@
         "47": false,
         "48": false,
         "49": false,
-        "50": true,
+        "50": false,
         "51": false,
         "52": false,
         "53": false,
