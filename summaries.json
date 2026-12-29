@@ -1,8 +1,20 @@
 {
-  "generated": "2026-12-28T04:41:42.093626+00:00",
+  "generated": "2026-12-29T00:07:16.896430+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
+        {
+          "headline": "Monrovia in 2026: bears, a new police chief, and two standout teens",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "3D printing workshop at the Library, Jan. 11",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Paid reel work offered to high school, college creators",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Suspect surrenders after barricade on North Canyon",
           "source": "Monrovia Now"
@@ -33,6 +45,10 @@
         },
         {
           "headline": "Lunch at LeRoy\u2019s",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Yarn and sewing hangout at the Library, Jan. 12",
           "source": "Monrovia Now"
         },
         {
@@ -68,22 +84,6 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "DUI checkpoint Dec. 27 in Monrovia",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Elf activities, holiday shopping at Historical Museum Sunday",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Monrovia trustee Wahbe named Citrus College board vice president",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Monrovia High senior wins full Notre Dame scholarship",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Monrovia Announces Winners Of 2026 Holiday Decorating Contests - Patch",
           "source": "Google News"
         },
@@ -96,27 +96,11 @@
           "source": "Google News"
         },
         {
+          "headline": "Biomarker Test May Catch Deadly Pancreatic Cancer Sooner - Medscape",
+          "source": "Google News"
+        },
+        {
           "headline": "Clint Eastwood dies at home in Carmel, California, at 96 - NBC Montana",
-          "source": "Google News"
-        },
-        {
-          "headline": "Aron Cabral - FloWrestling",
-          "source": "Google News"
-        },
-        {
-          "headline": "Nogales vs Monrovia JV Football - Aug 19, 2027 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia vs Shadow Hills Boys Basketball - Dec 5, 2026 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
-          "headline": "Monrovia vs Flintridge Sacred Heart Academy Girls Soccer - Jan 18, 2027 - Sports Illustrated",
-          "source": "Google News"
-        },
-        {
-          "headline": "Bell Gardens vs Monrovia Boys Basketball - Dec 21, 2026 - Sports Illustrated",
           "source": "Google News"
         },
         {
@@ -132,11 +116,15 @@
           "source": "Google News"
         },
         {
-          "headline": "'Monster El Ni\u00f1o' To Bare Its Teeth With Blizzards Burying CA Mountains In 12 Feet Of Snow",
+          "headline": "SUV With Infant Inside Crashes Into Valley Home, Ending CHP Pursuit",
           "source": "Patch Monrovia"
         },
         {
-          "headline": "In-N-Out Scam | Nude Baristas Busted At Bikini Cafe | $18 Costco Dog  | Donut Rivalry: CA 2026 Business News",
+          "headline": "Atmospheric River To Drench LA County Through New Year's Day, Threaten Rose Parade",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "6 Wounded In Mass Shooting At NorCal Sikh Temple",
           "source": "Patch Monrovia"
         },
         {
@@ -144,15 +132,11 @@
           "source": "Patch Monrovia"
         },
         {
-          "headline": "More Lettuce Recalled \u2014 For Listeria This Time: Recall Roundup",
-          "source": "Patch Monrovia"
-        },
-        {
           "headline": "Monrovia Announces Winners Of 2026 Holiday Decorating Contests",
           "source": "Patch Monrovia"
         },
         {
-          "headline": "2026 Was Stranger Than Fiction: Weird News & Oddities",
+          "headline": "CA's Best Schools 2026: Rankings For Elementary And High Schools, Colleges",
           "source": "Patch Monrovia"
         },
         {
@@ -170,6 +154,14 @@
         {
           "headline": "Monrovia Voices Support For School District After Superintendent Placed On Leave",
           "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Living In a Dog State? Cats Could Call For Recount",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Monrovia Weekly_12/28/2026",
+          "source": "HeySoCal"
         },
         {
           "headline": "Monrovia Weekly_12/24/2026",
@@ -206,10 +198,6 @@
         {
           "headline": "Monrovia Weekly_12/3/2026",
           "source": "HeySoCal"
-        },
-        {
-          "headline": "Monrovia Weekly_11/30/2026",
-          "source": "HeySoCal"
         }
       ],
       "relevance": {
@@ -238,20 +226,20 @@
         "22": false,
         "23": false,
         "24": false,
-        "25": true,
+        "25": false,
         "26": true,
         "27": true,
         "28": true,
         "29": true,
-        "30": true,
-        "31": true,
-        "32": false,
+        "30": false,
+        "31": false,
+        "32": true,
         "33": false,
-        "34": false,
-        "35": false,
+        "34": true,
+        "35": true,
         "36": true,
-        "37": false,
-        "38": true,
+        "37": true,
+        "38": false,
         "39": true,
         "40": true,
         "41": true,
@@ -261,10 +249,7 @@
         "45": true,
         "46": true,
         "47": true,
-        "48": true,
-        "49": true,
-        "50": true,
-        "51": true
+        "48": true
       }
     },
     "sgv": {
@@ -274,7 +259,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Regional Voucher Program Delivers 569 E-Bikes in San Gabriel Valley - MyNewsLA.com",
+          "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - Whittier Daily News",
           "source": "Google News SGV"
         },
         {
@@ -283,10 +272,6 @@
         },
         {
           "headline": "E-bike vouchers spread some San Gabriel Valley Christmas cheer - Pasadena Star News",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Christmas day restaurants - LAist",
           "source": "Google News SGV"
         },
         {
@@ -310,15 +295,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Update: San Gabriel Mountains placed under a high wind warning until Tuesday evening - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "New Year\u2019s Eve: How Southern California casinos are ringing in 2027 - San Gabriel Valley Tribune",
+          "headline": "These photos captured the many sides of US life in 2026, from election parties to a soaring soccer fan - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -326,19 +307,7 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Southern California job growth continues to outpace US - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "A guide to understanding AI jargon, from \u2018alignment\u2019 to \u2018hallucinations\u2019 - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Brutal job market hits Black women hardest, with long-term unemployment soaring - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "How many of these roadway secrets do you know? - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -346,48 +315,88 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "How many of these roadway secrets do you know? - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "Republicans should think twice before nominating JD Vance in 2028 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "Los Angeles Woman Shot in Hand Near Major Pasadena Intersection",
+          "headline": "What to Stream: \u2018Spider-Man: Brand New Day,\u2019 New Year\u2019s Eve specials, \u2018Forgotten Island\u2019 - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Short-handed USC men top Western Michigan for 6th straight win - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Memorial flowers placed on Frankie Valli\u2019s Walk of Fame star - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Pasadena Community Foundation Awards $200,000 to 12 Organizations to Combat Food Insecurity",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Two-Alarm Apartment Fire Injures Three, Displaces Five",
+          "headline": "California Orders 11 Auto Insurers to Justify Rates, Raising Possibility of Lower Premiums",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Parson\u2019s Nose Theater Says Anonymous Supporter Offered $25,000 Challenge Grant for New Donors",
+          "headline": "Local Family Commits $1 Million to Establish Leadership Center at Pasadena\u2019s Rose Bowl",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Fillmore Street Closed Near Huntington Hospital Through January 2028",
+          "headline": "New State Data Center Laws Take Effect Friday as Pasadena Weighs Restrictions",
           "source": "Pasadena Now"
         },
         {
-          "headline": "New Forecast Points to Prolonged Rain for Pasadena\u2019s New Year\u2019s Holiday",
+          "headline": "About 2,000 Law Enforcement Officials to Work Rose Parade, Pasadena Police Chief Says",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Marching Band From Mexico to Perform Today at El Portal Restaurant Ahead of Rose Parade",
+          "headline": "Just Days to File: Altadena and Pasadena Households Face December 31 Deadline for Edison\u2019s Eaton Fire Compensation Program",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Pasadena To Conduct 38th Kwanzaa Celebration Monday",
+          "headline": "Altadena Eaton Fire Survivors Sandbag Homes as New Year\u2019s Storms Approach",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Paintballs Strike Two Outside Rose Bowl",
+          "headline": "City Reports Old Pasadena Rose Parade Garages Not Sold Out, Parking Available",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Mississippi State to Treat Rose Parade Float Builders in Pasadena to Campus-Made Ice Cream",
+          "headline": "Pasadena\u2019s Bad Weather Shelter to Open Monday Night, With Rain in the Forecast",
           "source": "Pasadena Now"
         },
         {
-          "headline": "\u201cSignificant Amount of Rain\u201d Headed Towards Pasadena Next Week",
+          "headline": "A Look Ahead At This Week\u2019s Stormy Weather",
           "source": "Pasadena Now"
+        },
+        {
+          "headline": "Heavy Rain Forecast Prompts Santa Anita Racing Cancellations",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Experience the Rose Parade Bands Live at Bandfest in Pasadena",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Equestfest to Showcase Rose Parade Equestrian Units in Burbank",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Go Behind the Scenes at Rose Parade Decorating Places",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Help Recognize a Dedicated San Gabriel Volunteer by Jan. 6, 2027",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Rose Parade to Proceed in Rain Unless Weather Poses Safety Risk",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Three Injured in Pasadena Apartment Fire; 48 Residents Return Home",
@@ -414,107 +423,83 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "Pasadena\u2019s Kid-Friendly New Year\u2019s Eve Party Starts in the Morning",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "The Nation or the Land? Explore the American Story at The Huntington",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Train as a Pasadena Heritage Docent This January",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Happy Holidays",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Pasadena Police Holiday Events Bring Nearly 600 Toys to Children",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "K-EARTH 101 DJ Lara Scott Releases Clean Holiday Romance Set in L.A.",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "SoCal braces for atmospheric river bringing heavy rain and snow ahead of New Year",
+          "headline": "Cuba's UN ambassador denounces US strikes: 'No justification'",
           "source": "ABC7"
         },
         {
-          "headline": "Small plane makes emergency landing on Long Beach sand after losing engine power",
+          "headline": "'New Year's Rockin' Eve' will be a little bit country, a little bit rock-n-roll & lots of fun music",
           "source": "ABC7"
         },
         {
-          "headline": "Teenage boy killed in apparent DUI crash on 101 Fwy in Thousand Oaks, mourners confirm",
+          "headline": "1 dead, 5 injured in shooting at Sikh temple in California: Sheriff",
           "source": "ABC7"
         },
         {
-          "headline": "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba",
+          "headline": "1 dead in shooting at Sikh temple in San Joaquin County that injured 6, officials say",
           "source": "ABC7"
         },
         {
-          "headline": "New details emerge about victims of deadly South LA hit-and-run crash",
+          "headline": "'Yellowstone' actor Marlin 'Boots' Southerland dies at 80",
           "source": "ABC7"
         },
         {
-          "headline": "'There is video evidence' of fatal police shooting of Katie Timmerman in Oregon, police chief says",
+          "headline": "Visitors fall through ice at Big Bear Lake, video shows",
           "source": "ABC7"
         },
         {
-          "headline": "Trump says he won\u2019t sign chips export control bill but it can become law without him",
+          "headline": "More than half a million people lose power as powerful storms slam East Coast",
           "source": "ABC7"
         },
         {
-          "headline": "\u2018Godfather of AI\u2019 warns world risks a \u2018very bleak future\u2019 if AI isn\u2019t adequately controlled",
+          "headline": "Rainy New Year's expected in SoCal, threatening to drench Rose Parade",
           "source": "ABC7"
         },
         {
-          "headline": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+          "headline": "US has launched 'precision strike against Cuba,' Pres. Trump announces on Truth Social",
           "source": "ABC7"
         },
         {
-          "headline": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+          "headline": "Hundreds celebrate US strikes on Cuba in Miami\u2019s Little Havana neighborhood",
           "source": "ABC7"
         },
         {
-          "headline": "International Space Station crew members embark on spacewalk to replace pump module, NASA says",
+          "headline": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba",
           "source": "ABC7"
         },
         {
-          "headline": "American Dream Mall shooting: Gunfire near JD Sports in East Rutherford, New Jersey leads to evacuation, police say shooter not in custody",
+          "headline": "Christmas carolers leave sweet surprise on neighbor's doorbell camera",
           "source": "ABC7"
         },
         {
-          "headline": "Hollywood Sign tourists overwhelm neighborhood, prompting safety concerns from residents",
+          "headline": "Winterthur celebrates the holidays",
           "source": "ABC7"
         },
         {
-          "headline": "Our Lady of Fatima Catholic Church priest arrested, accused of arranging to meet with a minor for sexual purposes",
+          "headline": "Americans in Cuba advised to 'shelter in place' following US strike",
           "source": "ABC7"
         },
         {
-          "headline": "2 pedestrians killed, 1 hurt in South LA hit-and-run crash; 1 person later taken into custody",
+          "headline": "Japan executes 2 death row inmates including 2016 care home killer",
           "source": "ABC7"
         },
         {
-          "headline": "PCH remains closed near LA-Ventura county line as falling rocks prevent landslide cleanup",
+          "headline": "Storm timeline: SoCal braces for atmospheric river bringing heavy rain and snow ahead of New Year",
           "source": "ABC7"
         },
         {
-          "headline": "Driver sought after 3 pedestrians struck, seriously injured in Westlake hit-and-run",
+          "headline": "8-year-old girl receives wish of a lifetime thanks to Make-A-Wish and Chase",
           "source": "ABC7"
         },
         {
-          "headline": "LA speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers",
+          "headline": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
           "source": "ABC7"
         },
         {
-          "headline": "The Last Bookstore's Studio City location is up for sale, at risk of closing",
+          "headline": "15-year-old boy killed, teen driver arrested for DUI in rollover crash on 101 Fwy in Thousand Oaks",
           "source": "ABC7"
         },
         {
-          "headline": "Google's AI-powered traffic light project aims to save drivers time and gas",
+          "headline": "Eaton Fire victims brace for flooding, mudslides as series of storms approach SoCal",
           "source": "ABC7"
         }
       ],
@@ -523,14 +508,14 @@
         "1": true,
         "2": true,
         "3": true,
-        "4": false,
+        "4": true,
         "5": true,
         "6": false,
         "7": true,
         "8": false,
         "9": true,
         "10": true,
-        "11": true,
+        "11": false,
         "12": false,
         "13": false,
         "14": false,
@@ -540,7 +525,7 @@
         "18": false,
         "19": false,
         "20": true,
-        "21": true,
+        "21": false,
         "22": true,
         "23": true,
         "24": true,
@@ -550,25 +535,25 @@
         "28": true,
         "29": true,
         "30": true,
-        "31": false,
+        "31": true,
         "32": false,
-        "33": false,
+        "33": true,
         "34": true,
-        "35": false,
+        "35": true,
         "36": true,
-        "37": true,
-        "38": true,
+        "37": false,
+        "38": false,
         "39": false,
         "40": true,
         "41": false,
-        "42": true,
+        "42": false,
         "43": false,
         "44": false,
         "45": false,
         "46": false,
         "47": false,
         "48": false,
-        "49": false,
+        "49": true,
         "50": false,
         "51": false,
         "52": false,
@@ -576,11 +561,11 @@
         "54": false,
         "55": false,
         "56": false,
-        "57": false,
+        "57": true,
         "58": false,
-        "59": true,
+        "59": false,
         "60": false,
-        "61": false
+        "61": true
       }
     }
   }
