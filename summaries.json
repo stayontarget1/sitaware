@@ -1,8 +1,12 @@
 {
-  "generated": "2026-12-29T00:07:16.896430+00:00",
+  "generated": "2026-12-29T05:51:41.195449+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
+        {
+          "headline": "New Year's Eve on Myrtle canceled; Noon Year's Eve grab-and-go",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Monrovia in 2026: bears, a new police chief, and two standout teens",
           "source": "Monrovia Now"
@@ -80,10 +84,6 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "'Blind Date With A Book' wraps appear in Little Libraries",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Monrovia Announces Winners Of 2026 Holiday Decorating Contests - Patch",
           "source": "Google News"
         },
@@ -100,11 +100,15 @@
           "source": "Google News"
         },
         {
-          "headline": "Clint Eastwood dies at home in Carmel, California, at 96 - NBC Montana",
+          "headline": "Clint Eastwood dies at home in Carmel, California, at 96 - KABB",
           "source": "Google News"
         },
         {
           "headline": "Monrovia vs Rowland Girls Soccer - Dec 28, 2026 - Sports Illustrated",
+          "source": "Google News"
+        },
+        {
+          "headline": "Monrovia Changes New Year's Eve Celebration Plans Due To Forecasted Rain - Patch",
           "source": "Google News"
         },
         {
@@ -116,6 +120,14 @@
           "source": "Google News"
         },
         {
+          "headline": "Jimmy James Rodriguez Obituary (1963-2026) | Monrovia, CA - Echovita",
+          "source": "Google News"
+        },
+        {
+          "headline": "Monrovia Changes New Year's Eve Celebration Plans Due To Forecasted Rain",
+          "source": "Patch Monrovia"
+        },
+        {
           "headline": "SUV With Infant Inside Crashes Into Valley Home, Ending CHP Pursuit",
           "source": "Patch Monrovia"
         },
@@ -125,10 +137,6 @@
         },
         {
           "headline": "6 Wounded In Mass Shooting At NorCal Sikh Temple",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "'Tripledemic' Threatens Holiday Gatherings As Flu Deaths Quadruple",
           "source": "Patch Monrovia"
         },
         {
@@ -149,10 +157,6 @@
         },
         {
           "headline": "Monrovia Holiday Toy Drive To Benefit Local Families",
-          "source": "Patch Monrovia"
-        },
-        {
-          "headline": "Monrovia Voices Support For School District After Superintendent Placed On Leave",
           "source": "Patch Monrovia"
         },
         {
@@ -231,16 +235,16 @@
         "27": true,
         "28": true,
         "29": true,
-        "30": false,
+        "30": true,
         "31": false,
-        "32": true,
+        "32": false,
         "33": false,
         "34": true,
-        "35": true,
+        "35": false,
         "36": true,
         "37": true,
-        "38": false,
-        "39": true,
+        "38": true,
+        "39": false,
         "40": true,
         "41": true,
         "42": true,
@@ -249,7 +253,8 @@
         "45": true,
         "46": true,
         "47": true,
-        "48": true
+        "48": true,
+        "49": true
       }
     },
     "sgv": {
@@ -259,15 +264,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - Whittier Daily News",
           "source": "Google News SGV"
         },
         {
-          "headline": "Things to do in the San Gabriel Valley area, Dec. 25-Jan. 2 - San Gabriel Valley Tribune",
+          "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -275,7 +276,7 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "San Gabriel Mission procession draws followers and reflection amid candlelight - San Gabriel Valley Tribune",
+          "headline": "Things to do in the San Gabriel Valley area, Dec. 25-Jan. 2 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -283,11 +284,15 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "E-bike vouchers spread some San Gabriel Valley Christmas cheer - San Gabriel Valley Tribune",
+          "headline": "San Gabriel Mission procession draws followers and reflection amid candlelight - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
           "headline": "San Gabriel Valley Girls Athlete of the Week: Sofia Powell, Bishop Amat - Pasadena Star News",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "E-bike vouchers spread some San Gabriel Valley Christmas cheer - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -296,10 +301,6 @@
         },
         {
           "headline": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "These photos captured the many sides of US life in 2026, from election parties to a soaring soccer fan - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -332,6 +333,10 @@
         },
         {
           "headline": "Memorial flowers placed on Frankie Valli\u2019s Walk of Fame star - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Snow and heavy rains are making a mess of Christmas holiday travel - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -373,6 +378,10 @@
         {
           "headline": "A Look Ahead At This Week\u2019s Stormy Weather",
           "source": "Pasadena Now"
+        },
+        {
+          "headline": "Pasadena Prepares for Rose Parade Amid Countywide Flood Watch",
+          "source": "Colorado Blvd"
         },
         {
           "headline": "Heavy Rain Forecast Prompts Santa Anita Racing Cancellations",
@@ -419,8 +428,24 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "California Testing Finds PFAS Pesticide Residues on Nearly 40% of Nonorganic Produce Samples",
-          "source": "Colorado Blvd"
+          "headline": "Storm timeline: SoCal braces for atmospheric river bringing heavy rain and snow ahead of New Year",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Grand jury upgrades charges filed against two parents, Kiarious, Jazmine Hall, after brawl during softball game in Sugar Land, Texas",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Igor Mykhaylovych Lytvynchuk, tourist who hurled rock at endangered monk seal in Maui, Hawaii, pleads guilty to federal charges",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Ana Gabriela Amato, wife of Mexican soccer star Juli\u00e1n Qui\u00f1ones, dies",
+          "source": "ABC7"
+        },
+        {
+          "headline": "1 dead in shooting at Sikh temple in San Joaquin County that injured 6, officials say",
+          "source": "ABC7"
         },
         {
           "headline": "Cuba's UN ambassador denounces US strikes: 'No justification'",
@@ -432,10 +457,6 @@
         },
         {
           "headline": "1 dead, 5 injured in shooting at Sikh temple in California: Sheriff",
-          "source": "ABC7"
-        },
-        {
-          "headline": "1 dead in shooting at Sikh temple in San Joaquin County that injured 6, officials say",
           "source": "ABC7"
         },
         {
@@ -483,23 +504,7 @@
           "source": "ABC7"
         },
         {
-          "headline": "Storm timeline: SoCal braces for atmospheric river bringing heavy rain and snow ahead of New Year",
-          "source": "ABC7"
-        },
-        {
           "headline": "8-year-old girl receives wish of a lifetime thanks to Make-A-Wish and Chase",
-          "source": "ABC7"
-        },
-        {
-          "headline": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-          "source": "ABC7"
-        },
-        {
-          "headline": "15-year-old boy killed, teen driver arrested for DUI in rollover crash on 101 Fwy in Thousand Oaks",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Eaton Fire victims brace for flooding, mudslides as series of storms approach SoCal",
           "source": "ABC7"
         }
       ],
@@ -509,12 +514,12 @@
         "2": true,
         "3": true,
         "4": true,
-        "5": true,
-        "6": false,
-        "7": true,
-        "8": false,
+        "5": false,
+        "6": true,
+        "7": false,
+        "8": true,
         "9": true,
-        "10": true,
+        "10": false,
         "11": false,
         "12": false,
         "13": false,
@@ -536,36 +541,36 @@
         "29": true,
         "30": true,
         "31": true,
-        "32": false,
-        "33": true,
+        "32": true,
+        "33": false,
         "34": true,
         "35": true,
         "36": true,
-        "37": false,
+        "37": true,
         "38": false,
         "39": false,
-        "40": true,
-        "41": false,
-        "42": false,
+        "40": false,
+        "41": true,
+        "42": true,
         "43": false,
         "44": false,
         "45": false,
         "46": false,
         "47": false,
         "48": false,
-        "49": true,
+        "49": false,
         "50": false,
         "51": false,
         "52": false,
-        "53": false,
+        "53": true,
         "54": false,
         "55": false,
         "56": false,
-        "57": true,
+        "57": false,
         "58": false,
         "59": false,
         "60": false,
-        "61": true
+        "61": false
       }
     }
   }
