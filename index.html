@@ -866,7 +866,8 @@ if (window.matchMedia('(display-mode: standalone)').matches || navigator.standal
 }
 // Apply saved theme before render to prevent flash (storage can be blocked)
 try {
-  if (localStorage.getItem('sitaware-theme') === 'light') {
+  // Falls back to the key used before the app was renamed, so a saved theme carries over.
+  if ((localStorage.getItem('local-theme') || localStorage.getItem('sitaware-theme')) === 'light') {
     document.documentElement.classList.add('light');
     var tc = document.querySelector('meta[name="theme-color"]');
     if (tc) tc.content = '#ffffff';
@@ -1010,7 +1011,7 @@ function syncThemeButton() {
 }
 function toggleTheme() {
   var isLight = document.documentElement.classList.toggle('light');
-  try { localStorage.setItem('sitaware-theme', isLight ? 'light' : 'dark'); } catch (e) {}
+  try { localStorage.setItem('local-theme', isLight ? 'light' : 'dark'); } catch (e) {}
   syncThemeButton();
 }
 syncThemeButton();

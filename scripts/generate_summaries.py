@@ -47,7 +47,7 @@ def fetch_feed(url, timeout=15):
     """Fetch and parse an RSS/Atom feed, return list of headline strings."""
     headlines = []
     try:
-        req = Request(url, headers={"User-Agent": "SITAWARE-Bot/1.0"})
+        req = Request(url, headers={"User-Agent": "Local-Bot/1.0"})
         with urlopen(req, timeout=timeout) as resp:
             data = resp.read(MAX_FEED_BYTES)
         root = ET.fromstring(data)
