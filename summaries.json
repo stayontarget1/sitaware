@@ -1,8 +1,24 @@
 {
-  "generated": "2026-12-31T04:56:21.152994+00:00",
+  "generated": "2026-12-31T21:15:43.000472+00:00",
   "columns": {
     "monrovia": {
       "headlines": [
+        {
+          "headline": "Lunch at Merengue",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Injured Animal in North End of City",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Emergency Shelter Open at Santa Anita Family YMCA",
+          "source": "Monrovia Now"
+        },
+        {
+          "headline": "Rose Parade will not be held Jan. 1; Jan. 2 possible",
+          "source": "Monrovia Now"
+        },
         {
           "headline": "Trader Joe's office plan meeting Jan. 14",
           "source": "Monrovia Now"
@@ -68,23 +84,11 @@
           "source": "Monrovia Now"
         },
         {
-          "headline": "Coming Up in Monrovia",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Merry Christmas, Monrovia!",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Rebates available for energy upgrades at multifamily properties",
-          "source": "Monrovia Now"
-        },
-        {
-          "headline": "Storytime with park naturalists at the Library, Jan. 9",
-          "source": "Monrovia Now"
-        },
-        {
           "headline": "Monrovia Residents, Businesses Face New Restrictions On Watering Decorative Grass In 2027 - Patch",
+          "source": "Google News"
+        },
+        {
+          "headline": "Injured bear spotted in Monrovia neighborhood - NBC Los Angeles",
           "source": "Google News"
         },
         {
@@ -105,6 +109,14 @@
         },
         {
           "headline": "Fact Check Team: Americans are giving more to charity, but fewer people are donating - KATU",
+          "source": "Google News"
+        },
+        {
+          "headline": "Injured bear caught on video limping across Monrovia lawn - Whittier Daily News",
+          "source": "Google News"
+        },
+        {
+          "headline": "A post from in Livingston. - Click2Houston",
           "source": "Google News"
         },
         {
@@ -130,6 +142,18 @@
         {
           "headline": "Maria Melgoza Obituary (1939-2026) | Monrovia, CA - Echovita",
           "source": "Google News"
+        },
+        {
+          "headline": "Worst Of SoCal Storm Hits Tonight: County-By-County Guide To Flooding, Evacs, Closures",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Massive Storm Slams SoCal With Blizzard Conditions And Possible Tornadoes, Upending New Year's Celebrations",
+          "source": "Patch Monrovia"
+        },
+        {
+          "headline": "Celebrities We Lost In 2026: Icons, Music Legends And Activists Who Forever Changed Our World",
+          "source": "Patch Monrovia"
         },
         {
           "headline": "Monrovia Police Acknowledge Reports Of Injured Animal",
@@ -160,12 +184,12 @@
           "source": "Patch Monrovia"
         },
         {
-          "headline": "17 Family-Friendly New Year's Events To Ring In 2027 Across California",
+          "headline": "Monrovia To Host Free 'Noon Year's Eve' Celebration Dec. 31",
           "source": "Patch Monrovia"
         },
         {
-          "headline": "Monrovia To Host Free 'Noon Year's Eve' Celebration Dec. 31",
-          "source": "Patch Monrovia"
+          "headline": "Monrovia Weekly_12/31/2026",
+          "source": "HeySoCal"
         },
         {
           "headline": "Monrovia Weekly_12/28/2026",
@@ -202,10 +226,6 @@
         {
           "headline": "Monrovia Weekly_12/7/2026",
           "source": "HeySoCal"
-        },
-        {
-          "headline": "Monrovia Weekly_12/3/2026",
-          "source": "HeySoCal"
         }
       ],
       "relevance": {
@@ -217,9 +237,9 @@
         "5": true,
         "6": true,
         "7": true,
-        "8": false,
+        "8": true,
         "9": true,
-        "10": false,
+        "10": true,
         "11": true,
         "12": true,
         "13": true,
@@ -230,28 +250,28 @@
         "18": true,
         "19": true,
         "20": true,
-        "21": false,
+        "21": true,
         "22": false,
-        "23": true,
+        "23": false,
         "24": true,
-        "25": false,
-        "26": true,
-        "27": false,
-        "28": true,
-        "29": false,
-        "30": true,
-        "31": false,
+        "25": true,
+        "26": false,
+        "27": true,
+        "28": false,
+        "29": true,
+        "30": false,
+        "31": true,
         "32": true,
-        "33": false,
-        "34": false,
-        "35": true,
+        "33": true,
+        "34": true,
+        "35": false,
         "36": false,
-        "37": true,
+        "37": false,
         "38": true,
         "39": false,
-        "40": true,
+        "40": false,
         "41": true,
-        "42": true,
+        "42": false,
         "43": true,
         "44": true,
         "45": true,
@@ -259,15 +279,16 @@
         "47": true,
         "48": true,
         "49": true,
-        "50": true
+        "50": true,
+        "51": true,
+        "52": true,
+        "53": true,
+        "54": true,
+        "55": true
       }
     },
     "sgv": {
       "headlines": [
-        {
-          "headline": "Three San Gabriel Valley Restaurants Gain Liquor Licenses or Permits; County Clears Akinori Sushi in Pasadena to Reopen - Pasadena Now",
-          "source": "Google News SGV"
-        },
         {
           "headline": "10 issues to watch in the San Gabriel Valley, Whittier areas in 2027 - Whittier Daily News",
           "source": "Google News SGV"
@@ -277,15 +298,15 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "E-bike vouchers spread some San Gabriel Valley Christmas cheer - Pasadena Star News",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "Meet Kirby and Lotus, this week\u2019s Pets of the Week in the San Gabriel Valley - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "Meet Kirby and Lotus, this week\u2019s Pets of the Week in the San Gabriel Valley - Pasadena Star News",
+          "headline": "Meet Kirby and Lotus, this week\u2019s Pets of the Week in the San Gabriel Valley - Whittier Daily News",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Alexander: The 10 Southern California sports stories that mattered in 2026 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -294,10 +315,6 @@
         },
         {
           "headline": "Rose Parade 2027: Much changes year after year, but not the 5.5-mile route - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "A guide to understanding AI jargon, from \u2018alignment\u2019 to \u2018hallucinations\u2019 - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -317,23 +334,11 @@
           "source": "Google News SGV"
         },
         {
-          "headline": "Fisherman who broke through ice at San Gabriel Mountains lake dies - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Lakers can\u2019t hang with vintage LeBron James and 76ers - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
           "headline": "Larry Wilson: Eight years of Gov. Gavin Newsom - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "This week\u2019s bestsellers at Southern California\u2019s independent bookstores - San Gabriel Valley Tribune",
-          "source": "Google News SGV"
-        },
-        {
-          "headline": "Six Flags Magic Mountain to demolish X2 coaster - San Gabriel Valley Tribune",
+          "headline": "Six Flags Magic Mountain closes as major rainstorm looms - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
@@ -341,51 +346,95 @@
           "source": "Google News SGV"
         },
         {
+          "headline": "Fisherman who broke through ice at San Gabriel Mountains lake dies - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Disneyland closing early on New Year\u2019s Day as major storm approaches - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Volunteers spread out for annual bird count - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Artemi Panarin gets 1,000th career point as Kings rally past Maple Leafs - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
           "headline": "Alexander: Here\u2019s to the readers \u2013 Second Easiest Column of the Year - San Gabriel Valley Tribune",
           "source": "Google News SGV"
         },
         {
-          "headline": "Disappointment and Disbelief Greet First Weather Postponement of Rose Parade",
+          "headline": "2026 in photos: SCNG photographers display their top images - San Gabriel Valley Tribune",
+          "source": "Google News SGV"
+        },
+        {
+          "headline": "Rose Parade Officially Rescheduled for Saturday, Jan. 2, at 8 a.m.",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Rose Bowl Game Remains on Schedule Despite Rose Parade Postponement",
+          "headline": "Digital Rose Parade Tickets Updated to Saturday, Jan. 2",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Supervisor Barger Backs Postponing Pasadena\u2019s Rose Parade, Citing Public Safety",
+          "headline": "Colorado Boulevard Will Not Close on New Year\u2019s Eve Due to Rose Parade Postponement",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Rose Parade Postponed; Tournament Cannot Yet Confirm Saturday as New Date",
+          "headline": "Rose Parade Participants Say Postponement Was the Right Call",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Fire Damages Pasadena Home, Causes $200,000 in Losses",
+          "headline": "Edison Eaton Fire Compensation Program Claim Deadline is Today, Survivors Have Until Jan. 7 Cutoff for Certain Lawsuits",
           "source": "Pasadena Now"
         },
         {
-          "headline": "CHP Prepares for New Year\u2019s Enforcement Campaign",
+          "headline": "New Year\u2019s Eve Run With the Roses 5K Postponed Because of Storm",
           "source": "Pasadena Now"
         },
         {
-          "headline": "New Federal Disaster Loans Open to Altadenans Are for October Storm, Not Eaton Fire",
+          "headline": "What Happens When You Push Back the Rose Parade By a Day",
           "source": "Pasadena Now"
         },
         {
-          "headline": "County Warns Homeowners of Contractor Financing Fraud; Altadena Office Can Help",
+          "headline": "City Closes Arroyo Seco Trails in West Pasadena; Meanwhile East Pasadena Records More Than an Inch of Rain",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Rotary Float Committee Hosts Holiday Party, Service Club Leaders\u2019 Summit Ahead of Rose Parade",
+          "headline": "Pasadena Unified\u2019s All-Star Band Awaits New Rose Parade Date After Storm Postponement",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Edison Says Eaton Fire Compensation Payments Have Reached $835 Million as Claims Accelerate, Deadline is Thursday",
+          "headline": "Area Residents Can Join Altadena Town Hall on El Ni\u00f1o Storm Preparation",
           "source": "Pasadena Now"
         },
         {
-          "headline": "Rose Bowl CFP Quarterfinal Remains Set for Jan. 1 Despite Parade Cancellation",
+          "headline": "Rose Parade Moves to Saturday: What Families, Fans and Visitors Need to Know",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "South Pasadena\u2019s 2027 Rose Parade Float Opens to the Public",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Heavy Rain on New Year\u2019s Eve: Safety Tips for Drivers",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "What To Do This Weekend: Jan 1-3, 2027",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Marching Band Families Weigh Safety Risks and Adjust Travel Plans After Parade Postponement",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Heavy Rain Could Bring Flash Flooding, Mudslides to Los Angeles County",
+          "source": "Colorado Blvd"
+        },
+        {
+          "headline": "Rose Bowl CFP Quarterfinal Remains Set for Jan. 1 Despite Parade Postponement",
           "source": "Colorado Blvd"
         },
         {
@@ -409,31 +458,27 @@
           "source": "Colorado Blvd"
         },
         {
-          "headline": "A Little Glue, a Lot of Alhambra: Mayor Feels Right at Home Volunteering on Rose Parade Float",
-          "source": "Colorado Blvd"
+          "headline": "ABC7 has your chance to win tickets to the Monster Energy SMX World Championship",
+          "source": "ABC7"
         },
         {
-          "headline": "Survivor-Led Performance Brings Eaton Fire Stories to Altadena and Pasadena",
-          "source": "Colorado Blvd"
+          "headline": "Trump signs aviation safety bill based on lessons from 2025 midair collision over Potomac River",
+          "source": "ABC7"
         },
         {
-          "headline": "Kidspace Reschedules Happy Noon Year Celebration to Jan. 3",
-          "source": "Colorado Blvd"
+          "headline": "Magnitude 3.0 earthquake strikes Manhattan Beach area, USGS says",
+          "source": "ABC7"
         },
         {
-          "headline": "Pasadena Urges Residents To Prepare for Heavy Rain, Possible Flooding",
-          "source": "Colorado Blvd"
+          "headline": "10-year-old boy dies in fall from 32nd-floor balcony at apartment building in Long Island City, Queens",
+          "source": "ABC7"
         },
         {
-          "headline": "Evacuation Warning, Parking Restrictions Set for Sierra Madre Ahead of Winter Storm",
-          "source": "Colorado Blvd"
+          "headline": "Nicole 'Snooki' Polizzi opens up about new health challenge",
+          "source": "ABC7"
         },
         {
-          "headline": "Pasadena Seeks Volunteers for 2027 Homeless Count",
-          "source": "Colorado Blvd"
-        },
-        {
-          "headline": "Los Angeles earthquake: 3.2-magnitude quake strikes off coast of Manhattan Beach, USGS says",
+          "headline": "Tulare County, California fire captain dies while fighting house fire in the Sierra Nevada foothills",
           "source": "ABC7"
         },
         {
@@ -441,35 +486,31 @@
           "source": "ABC7"
         },
         {
+          "headline": "New Year's Eve: Fireworks light up Sydney and Auckland as the world welcomes 2027 amid heightened security",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Southern California braces for New Year's storm and potentially life-threatening flooding",
+          "source": "ABC7"
+        },
+        {
+          "headline": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein's Zorro Ranch",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Suspect arrested in connection to 3 Santa Monica assaults, West Hollywood crowbar attack",
+          "source": "ABC7"
+        },
+        {
+          "headline": "US-Cuba news: State Department issues rare regional travel warning for Caribbean after strikes",
+          "source": "ABC7"
+        },
+        {
+          "headline": "Judge orders release of University of San Francisco nurse Ann Lawani from ICE custody",
+          "source": "ABC7"
+        },
+        {
           "headline": "Dangerous storm to intensify across SoCal through New Year's Day",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Officials hope to move Rose Parade to Saturday, but date still unconfirmed as powerful storm looms",
-          "source": "ABC7"
-        },
-        {
-          "headline": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport",
-          "source": "ABC7"
-        },
-        {
-          "headline": "White House sends war powers notification on Cuba to Congress",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Storm expected to drench California; Yosemite to temporarily close",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Lindsay Clancy back in court ahead of March retrial",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Snap settles with states over child safety claims",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Gemini 4 AI models from Google had codes stolen over Christmas break, Google says",
           "source": "ABC7"
         },
         {
@@ -477,39 +518,23 @@
           "source": "ABC7"
         },
         {
-          "headline": "Marine veteran home for Christmas after 28 years in prison following sentence commutation",
+          "headline": "'New Year's Rockin' Eve' 2027: Who's performing, how to watch, more",
           "source": "ABC7"
         },
         {
-          "headline": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
+          "headline": "President Trump signs law banning Chinese cars from US for 15 years",
           "source": "ABC7"
         },
         {
-          "headline": "Autopsy results released for woman shot and killed during San Francisco road rage incident",
+          "headline": "Suspicious Polymarket bets hit big just before the US strike on Cuba",
           "source": "ABC7"
         },
         {
-          "headline": "What's open and closed on New Year's Day 2027",
+          "headline": "Two-thirds of US states reporting high flu activity, CDC data shows",
           "source": "ABC7"
         },
         {
-          "headline": "90-year-old man kills son's 43-yesr-old wife in apparent murder-suicide in Brazoria County, sheriff's office says",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Another jaguar spotted in Arizona, raising hope for species in US",
-          "source": "ABC7"
-        },
-        {
-          "headline": "'MoveMakers Philly' inspires the next generation of talented dancers",
-          "source": "ABC7"
-        },
-        {
-          "headline": "Pope Leo calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+          "headline": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
           "source": "ABC7"
         }
       ],
@@ -518,20 +543,20 @@
         "1": true,
         "2": true,
         "3": true,
-        "4": true,
-        "5": true,
+        "4": false,
+        "5": false,
         "6": true,
-        "7": true,
+        "7": false,
         "8": false,
         "9": false,
-        "10": false,
+        "10": true,
         "11": false,
-        "12": true,
-        "13": true,
-        "14": false,
+        "12": false,
+        "13": false,
+        "14": true,
         "15": false,
-        "16": false,
-        "17": true,
+        "16": true,
+        "17": false,
         "18": false,
         "19": false,
         "20": true,
@@ -558,19 +583,19 @@
         "41": true,
         "42": false,
         "43": false,
-        "44": true,
-        "45": true,
+        "44": false,
+        "45": false,
         "46": false,
         "47": false,
-        "48": true,
+        "48": false,
         "49": false,
-        "50": false,
+        "50": true,
         "51": false,
         "52": false,
         "53": false,
         "54": false,
-        "55": false,
-        "56": true,
+        "55": true,
+        "56": false,
         "57": false,
         "58": false,
         "59": false,
